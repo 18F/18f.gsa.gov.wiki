@@ -3,7 +3,8 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
 ## If you work for 18F
 (First, make sure you have the [laptop script installed](https://github.com/18F/laptop))
 
-1. Clone 18f.gsa.gov over ssh, run: `git clone git@github.com:18F/18f.gsa.gov.git` in your code directory. This will download the entire 18f.gsa.gov project.
+1. Open Terminal
+1. Clone 18f.gsa.gov over ssh by running: `git clone git@github.com:18F/18f.gsa.gov.git` in your code directory. This will download the entire 18f.gsa.gov project.
 1. If you're using a mac, run: `git config --global core.editor /usr/bin/vim`
 1. Make a new branch, run `git checkout -b your-new-branch`
 1. Make your changes!
