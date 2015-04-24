@@ -30,9 +30,9 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
 
     Type `I` to enter "insert mode" and then write your commit message. This should be a detailed and descriptive message about what you are changing. 
 
-    Press `esc` to get out of insert mode
+    Press `esc` to get out of insert mode.
 
-    Type `:wq` to save and quit
+    Type `:wq` to save and quit.
     
     After you commit you should see a message like this in the terminal:
     ```
@@ -50,7 +50,7 @@ If you need to do more editing, your workflow looks like this from here on out:
 1. `git commit`
 1. `git push`
 
-(If you are unsure if you have run a command correctly, use 'git status' to check your work.)
+(If you are unsure if you have run a command correctly, use `git status` to check your work.)
 
 You're done! If you go to https://github.com/18f/18f.gsa.gov and click on "Branches" you should find your branch in the list, you might even see a button to create a pull request. If you don't see one, go here: github.com/18f/18f.gsa.gov/pull/new, click the "compare" button and choose your branch from the list. Go ahead and do that now then drop a note in #18f-site or #blog and ask somebody to review it.
 
