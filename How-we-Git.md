@@ -1,7 +1,8 @@
 When contributing to 18f.gsa.gov, we typically work on branches off of the main repo: not forks. What does this mean?
 
 ## If you work for 18F
-* Clone 18f.gsa.gov over ssh, run: `git clone git@github.com:18F/18f.gsa.gov.git` in your code directory. This will download the entire 18f.gsa.gov project.
+
+1. Clone 18f.gsa.gov over ssh, run: `git clone git@github.com:18F/18f.gsa.gov.git` in your code directory. This will download the entire 18f.gsa.gov project.
 1. If you're using a mac, run: `git config --global core.editor /usr/bin/vim`
 1. Make a new branch, run `git checkout -b your-new-branch`
 1. Make your changes!
@@ -36,6 +37,7 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
 1. Push your changes back to GitHub, run: `git push --set-upstream origin your-branch`. The `--set-upstream` part will tell git to remember to always push `your-branch` to GitHub's (`origin`) copy of `your-branch`.
 
 If you need to do more editing, your workflow looks like this from here on out:
+
 1. edit the file
 1. `git add path/to/file.extn` (if you're not sure of the path, run `git status`
 1. `git commit`
