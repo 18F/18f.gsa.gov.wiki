@@ -27,8 +27,11 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
 1. To complete the commit, run: `git commit`
     
     Now you're in an application called `vim`, a text editor kind of like Sublime, but it only works from the terminal. You might notice you can't type much in vim, and there's no obvious way to get out of it. Here are some quick tips, and see our "Beginner's guide to `vim` for more information.
+
     Type `I` to enter "insert mode" and then write your commit message. This should be a detailed and descriptive message about what you are changing. 
+
     Press `esc` to get out of insert mode
+
     Type `:wq` to save and quit
     
     After you commit you should see a message like this in the terminal:
@@ -37,11 +40,12 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
      1 file changed, xxx insertions(+), yy deletions(-)
     ```
     :tada: you did it! You committed your changes. Now they are saved for all of history.
+
 1. Push your changes back to GitHub, run: `git push --set-upstream origin your-branch`. The `--set-upstream` part will tell git to remember to always push `your-branch` to GitHub's (`origin`) copy of `your-branch`. You only need to do this one time per branch. 
 
 If you need to do more editing, your workflow looks like this from here on out:
 
-1. edit the file
+1. Edit the file. Save it. 
 1. `git add path/to/file.extn` (if you're not sure of the path, run `git status`)
 1. `git commit`
 1. `git push`
