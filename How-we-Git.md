@@ -7,11 +7,12 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
 
 ## If you work for 18F
 
-(First, make sure you have the [laptop script installed](https://github.com/18F/laptop)) If you get any errors, submit them as issues: to <https://github.com/18F/laptop/issues>
+### Making your first changes
 
-1. In the Finder, create a folder called "code"
+First, make sure you [run through the GitHub tutorial](https://18f.gsa.gov/2015/03/03/how-to-use-github-and-the-terminal-a-guide/). (If you get any errors with the laptop script, submit them as issues: to <https://github.com/18F/laptop/issues>)
+
 1. Open Terminal
-1. Navigate to your code directory by running `cd code`
+1. Navigate to the `code` directory you created in the GitHub tutorial by running `cd ~/code`
 1. Clone 18f.gsa.gov over ssh by running: `git clone git@github.com:18F/18f.gsa.gov.git` while in your code directory. This will download the entire 18f.gsa.gov project.
 1. If you're using a mac, run: `git config --global core.editor /usr/bin/vim`
 1. Make a new branch by running `git checkout -b your-new-branch`
@@ -34,7 +35,7 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
 1. Add it to your commit by running: `git add _posts/2015-04-25-my-new-post.md`
 1. To complete the commit, run: `git commit`
     
-    Now you're in an application called `vim`, a text editor kind of like Sublime, but it only works from the terminal. You might notice you can't type much in vim, and there's no obvious way to get out of it. Here are some quick tips. Learn more by playing the Zelda-meets-text-editing game [Vim Adventures](http://vim-adventures.com/) or by reading [this in-depth guide](https://www.linux.com/learn/tutorials/228600-vim-101-a-beginners-guide-to-vim).
+    Now you're in an application called `vim`, a text editor kind of like Sublime, but it only works from the command line. You might notice you can't type much in vim, and there's no obvious way to get out of it. Here are some quick tips. Learn more by playing the Zelda-meets-text-editing game [Vim Adventures](http://vim-adventures.com/) or by reading [this in-depth guide](https://www.linux.com/learn/tutorials/228600-vim-101-a-beginners-guide-to-vim).
 
     Type `I` to enter "insert mode" and then write your commit message. This should be a detailed and descriptive message about what you are changing. 
 
@@ -66,12 +67,14 @@ You only need to clone 18f.gsa.gov once. When you return to edit a future post, 
 
 (If you are unsure if you have run a command correctly, use `git status` to check your work.)
 
-You're done! If you go to https://github.com/18f/18f.gsa.gov and click on "Branches" you should find your branch in the list, you might even see a button to create a pull request.
+You're done!
 
 ### When you are finished editing
+
+ After you push your changes, go to https://github.com/18f/18f.gsa.gov and click on "Branches" you should find your branch in the list, you might even see a button to create a pull request.
 
 When you are finished editing (or whenever you're ready for feedback from others) go to <https://github.com/18f/18f.gsa.gov/pull/new>, click the "compare" button. 
 
 On this screen you should see two dropdown buttons, one that reads "base: **staging**" and another that reads "compare: **staging**". _Base_ is the name of the branch you want your changes to go to and _compare_ is the name of the branch where your changes are. **To submit your changes,** click "compare" and choose your branch.
 
-Notify the appropriate authors/channel in slack about your changes and request that someone else complete the merge. 
+Notify the appropriate authors and the #blog channel about your changes and request that someone else complete the merge. You can also notify the entire blog team by writing @18F/blog.
