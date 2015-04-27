@@ -20,8 +20,8 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
 1. When you're finished editing, flip back to Terminal and run: `git status` 
     you should see a screen that looks something like this:
     ```
-    On branch secret-weapon-post
-    Your branch is up-to-date with 'origin/secret-weapon-post'.
+    On branch your-new-branch
+    Your branch is up-to-date with 'origin/your-new-branch'.
     Changes not staged for commit:
       (use "git add <file>..." to update what will be committed)
       (use "git checkout -- <file>..." to discard changes in working directory)
@@ -34,7 +34,7 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
 1. Add it to your commit by running: `git add _posts/2015-04-25-my-new-post.md`
 1. To complete the commit, run: `git commit`
     
-    Now you're in an application called `vim`, a text editor kind of like Sublime, but it only works from the terminal. You might notice you can't type much in vim, and there's no obvious way to get out of it. Here are some quick tips, and see our "Beginner's guide to `vim` for more information.
+    Now you're in an application called `vim`, a text editor kind of like Sublime, but it only works from the terminal. You might notice you can't type much in vim, and there's no obvious way to get out of it. Here are some quick tips. Learn more by playing the Zelda-meets-text-editing game [Vim Adventures](http://vim-adventures.com/) or reading [this guide](https://www.linux.com/learn/tutorials/228600-vim-101-a-beginners-guide-to-vim).
 
     Type `I` to enter "insert mode" and then write your commit message. This should be a detailed and descriptive message about what you are changing. 
 
@@ -62,7 +62,7 @@ You only need to clone 18f.gsa.gov once. When you return to edit a future post, 
 1. Open and edit your file in Sublime Text. Save it. 
 1. `git add path/to/file.extn` (if you're not sure of the path, run `git status`)
 1. `git commit`
-1. `git push`
+1. `git push origin your-new-branch`
 
 (If you are unsure if you have run a command correctly, use `git status` to check your work.)
 
