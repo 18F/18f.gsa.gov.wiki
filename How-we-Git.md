@@ -2,7 +2,7 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
 
 1. [If you work for 18F](#if-you-work-for-18f)
 1. [After your first commit](#after-your-first-commit)
-1. [When you are finished editing](#When-you-are-finished-editing)
+1. [When you are finished editing](#when-you-are-finished-editing)
 1. [If you don't work for 18F](#if-you-dont-work-for-18f)
 
 ## If you work for 18F
