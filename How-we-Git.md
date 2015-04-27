@@ -1,7 +1,12 @@
 When contributing to 18f.gsa.gov, we typically work on branches off of the main repo: not forks. What does this mean?
 
+1. [If you work for 18F](#if-you-work-for-18f)
+1. [After your first commit](#after-your-first-commit)
+1. [If you don't work for 18F](#if-you-dont-work-for-18f)
+
 ## If you work for 18F
-(First, make sure you have the [laptop script installed](https://github.com/18F/laptop))
+
+(First, make sure you have the [laptop script installed](https://github.com/18F/laptop)) If you get any errors, submit them as issues: to <https://github.com/18F/laptop/issues>
 
 1. Open Terminal
 1. Clone 18f.gsa.gov over ssh, run: `git clone git@github.com:18F/18f.gsa.gov.git` in your code directory. This will download the entire 18f.gsa.gov project.
@@ -43,6 +48,8 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
 
 1. Push your changes back to GitHub, run: `git push --set-upstream origin your-branch`. The `--set-upstream` part will tell git to remember to always push `your-branch` to GitHub's (`origin`) copy of `your-branch`. You only need to do this one time per branch. 
 
+### After your first commit:
+
 If you need to do more editing, your workflow looks like this from here on out:
 
 1. Edit the file. Save it. 
@@ -52,6 +59,11 @@ If you need to do more editing, your workflow looks like this from here on out:
 
 (If you are unsure if you have run a command correctly, use `git status` to check your work.)
 
-You're done! If you go to https://github.com/18f/18f.gsa.gov and click on "Branches" you should find your branch in the list, you might even see a button to create a pull request. If you don't see one, go here: github.com/18f/18f.gsa.gov/pull/new, click the "compare" button and choose your branch from the list. Go ahead and do that now then drop a note in #18f-site or #blog and ask somebody to review it.
+You're done! If you go to https://github.com/18f/18f.gsa.gov and click on "Branches" you should find your branch in the list, you might even see a button to create a pull request.
 
-:tada: you made it through!
+### When you are finished editing
+
+When you are finished editing (or whenever you're ready for feedback from others) go to <https://github.com/18f/18f.gsa.gov/pull/new>, click the "compare" button. 
+
+On this screen you should see two dropdown buttons, one that reads "base: **staging**" and another that reads "compare: **staging**". _Base_ is the name of the branch you want your changes to go to and _compare_ is the name of the branch where your changes are. **To submit your changes,** click "compare" and choose your branch.
+
