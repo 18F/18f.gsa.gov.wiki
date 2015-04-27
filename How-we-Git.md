@@ -34,7 +34,7 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
 1. Add it to your commit by running: `git add _posts/2015-04-25-my-new-post.md`
 1. To complete the commit, run: `git commit`
     
-    Now you're in an application called `vim`, a text editor kind of like Sublime, but it only works from the terminal. You might notice you can't type much in vim, and there's no obvious way to get out of it. Here are some quick tips. Learn more by playing the Zelda-meets-text-editing game [Vim Adventures](http://vim-adventures.com/) or reading [this guide](https://www.linux.com/learn/tutorials/228600-vim-101-a-beginners-guide-to-vim).
+    Now you're in an application called `vim`, a text editor kind of like Sublime, but it only works from the terminal. You might notice you can't type much in vim, and there's no obvious way to get out of it. Here are some quick tips. Learn more by playing the Zelda-meets-text-editing game [Vim Adventures](http://vim-adventures.com/) or by reading [this in-depth guide](https://www.linux.com/learn/tutorials/228600-vim-101-a-beginners-guide-to-vim).
 
     Type `I` to enter "insert mode" and then write your commit message. This should be a detailed and descriptive message about what you are changing. 
 
@@ -75,4 +75,3 @@ When you are finished editing (or whenever you're ready for feedback from others
 On this screen you should see two dropdown buttons, one that reads "base: **staging**" and another that reads "compare: **staging**". _Base_ is the name of the branch you want your changes to go to and _compare_ is the name of the branch where your changes are. **To submit your changes,** click "compare" and choose your branch.
 
 Notify the appropriate authors/channel in slack about your changes and request that someone else complete the merge. 
-
