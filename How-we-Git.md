@@ -2,16 +2,19 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
 
 1. [If you work for 18F](#if-you-work-for-18f)
 1. [After your first commit](#after-your-first-commit)
+1. [When you are finished editing](#When-you-are-finished-editing)
 1. [If you don't work for 18F](#if-you-dont-work-for-18f)
 
 ## If you work for 18F
 
 (First, make sure you have the [laptop script installed](https://github.com/18F/laptop)) If you get any errors, submit them as issues: to <https://github.com/18F/laptop/issues>
 
+1. In the Finder, create a folder called "code"
 1. Open Terminal
-1. Clone 18f.gsa.gov over ssh, run: `git clone git@github.com:18F/18f.gsa.gov.git` in your code directory. This will download the entire 18f.gsa.gov project.
+1. Navigate to your code directory by running `cd code`
+1. Clone 18f.gsa.gov over ssh by running: `git clone git@github.com:18F/18f.gsa.gov.git` while in your code directory. This will download the entire 18f.gsa.gov project.
 1. If you're using a mac, run: `git config --global core.editor /usr/bin/vim`
-1. Make a new branch, run `git checkout -b your-new-branch`
+1. Make a new branch by running `git checkout -b your-new-branch`
 1. Flip over to your text editor (Sublime Text) and open the document you wish to edit. 
 1. Make your changes!
 1. When you're finished editing, flip back to Terminal and run: `git status` 
@@ -28,7 +31,7 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
     no changes added to commit (use "git add" and/or "git commit -a")
     ```
     The line that starts "modified" in the middle should be the path to the file you edited.
-1. Add it to your commit, run: `git add _posts/2015-04-25-my-new-post.md`
+1. Add it to your commit by running: `git add _posts/2015-04-25-my-new-post.md`
 1. To complete the commit, run: `git commit`
     
     Now you're in an application called `vim`, a text editor kind of like Sublime, but it only works from the terminal. You might notice you can't type much in vim, and there's no obvious way to get out of it. Here are some quick tips, and see our "Beginner's guide to `vim` for more information.
@@ -46,13 +49,17 @@ When contributing to 18f.gsa.gov, we typically work on branches off of the main 
     ```
     :tada: you did it! You committed your changes. Now they are saved for all of history.
 
-1. Push your changes back to GitHub, run: `git push --set-upstream origin your-branch`. The `--set-upstream` part will tell git to remember to always push `your-branch` to GitHub's (`origin`) copy of `your-branch`. You only need to do this one time per branch. 
+1. Push your changes back to GitHub by running: `git push --set-upstream origin your-branch`. The `--set-upstream` part will tell git to remember to always push `your-branch` to GitHub's (`origin`) copy of `your-branch`. You only need to do this one time per branch. 
 
 ### After your first commit:
 
-If you need to do more editing, your workflow looks like this from here on out:
+You only need to clone 18f.gsa.gov once. When you return to edit a future post, your workflow will look like this:
 
-1. Edit the file. Save it. 
+1. Open terminal
+1. `cd code`
+1. `cd 18f.gsa.gov`
+1. `git checkout -b your-new-branch`
+1. Open and edit your file in Sublime Text. Save it. 
 1. `git add path/to/file.extn` (if you're not sure of the path, run `git status`)
 1. `git commit`
 1. `git push`
@@ -66,4 +73,6 @@ You're done! If you go to https://github.com/18f/18f.gsa.gov and click on "Branc
 When you are finished editing (or whenever you're ready for feedback from others) go to <https://github.com/18f/18f.gsa.gov/pull/new>, click the "compare" button. 
 
 On this screen you should see two dropdown buttons, one that reads "base: **staging**" and another that reads "compare: **staging**". _Base_ is the name of the branch you want your changes to go to and _compare_ is the name of the branch where your changes are. **To submit your changes,** click "compare" and choose your branch.
+
+Notify the appropriate authors/channel in slack about your changes and request that someone else complete the merge. 
 
