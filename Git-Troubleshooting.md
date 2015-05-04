@@ -103,11 +103,13 @@ Auto-merging Gemfile
 Automatic merge failed; fix conflicts and then commit the result.
 ```
 
-Congratulations! You got a merge conflict! As with other errors: You're OK! Don't worry! Resolving merge conflicts is kind of a pain, but we all have to endure them eventually. They happen when the same part of the same file is edited by two different people. In this case it happened on the files `_data/team.json`, `_data/projects.json`, `_data/pif_projects.json` and `Gemfile.lock`, but in your situation it will be whatever files start are listed with `CONFLICT` at the beginning
+Congratulations! You got a merge conflict! As with other errors: You're OK! Don't worry! Resolving merge conflicts is kind of a pain, but we all have to endure them eventually. They happen when the same part of the same file is edited by two different people. In this case it happened on the files `_data/team.json`, `_data/projects.json`, `_data/pif_projects.json` and `Gemfile.lock`, but in your situation it will be whatever files start are listed with `CONFLICT` at the beginning. If you're not sure, `git status` will list out the problem files and help figure out which need troubleshooting.
 
 **To Fix It:**
+
 1. Open each file in your text editor.
     Once you have it open you should see some strange markup in the file. Something like
+    
     ```
     <<<<<<<< HEAD
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas eget magna non libero blandit ultrices in et tellus. Ut a
@@ -117,9 +119,11 @@ Congratulations! You got a merge conflict! As with other errors: You're OK! Don'
     chips pop-up. Occupy crucifix lumbersexual Thundercats chambray kogi hashtag,
     >>>>>>>> c0022fdd9d5b3b4e0bc5fb41f7ee32a003636b67
     ```
+    
     This is Git's way of showing you where the files are different. Git leaves it to you to figure out which is correct. 
+    
     The `<<<<<<<< HEAD` marks where your branch is right now, the `>>>>>>>> c0022fdd9d5b3b4e0bc5fb41f7ee32a003636b67` marks the changes you're attempting to merge, and the `=`s are used to split them up. Unless you are *absolutely sure* you know all the differences and which are correct, **review these carefully.**
-1. You can resolve these conflicts by deleting the goofy markup and leaving only the correct content.
+1. You can resolve these conflicts by deleting the goofy markup and leaving only the correct content. Only you and your collaborators know what "correct" means, this guide can't help you with that.
 1. When you're finished, run `git add the-file-you-just-fixed.md` to add the fixed file to your commit
 1. When you're finished with *all the files* run `git commit` to bring up the `vim` commit message screen. And type `:wq`
 
