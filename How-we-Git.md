@@ -78,3 +78,13 @@ When you are finished editing (or whenever you're ready for feedback from others
 On this screen you should see two dropdown buttons, one that reads "base: **staging**" and another that reads "compare: **staging**". _Base_ is the name of the branch you want your changes to go to and _compare_ is the name of the branch where your changes are. **To submit your changes,** click "compare" and choose your branch.
 
 Notify the appropriate authors and the #blog channel about your changes and request that someone else complete the merge. You can also notify the entire blog team by writing @18F/blog.
+
+## If you don't work for 18F
+
+If you don't work for 18F, you'll follow the same basic instructions as before but you'll need to fork the repo first.
+
+1. [Click here to fork the repo](https://github.com/18F/18f.gsa.gov/fork/)
+    After you fork, you'll have your own copy on GitHub at a url like: https://github.com/`your-username`/18f.gsa.gov
+1. Go to your fork and clone it to your local machine.
+    
+    Now you can follow the normal flow above except when you make a pull request you'll want to be sure to click the link that says "compare across forks" and choose your fork and branch.
