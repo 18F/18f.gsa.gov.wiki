@@ -57,7 +57,7 @@ First, make sure you [run through the GitHub tutorial](https://18f.gsa.gov/2015/
 You only need to clone 18f.gsa.gov once. When you return to edit a future post, your workflow will look like this:
 
 1. Open terminal
-1. `cd code`
+1. `cd ~/code`
 1. `cd 18f.gsa.gov`
 1. `git checkout -b your-new-branch`
 1. Open and edit your file in Sublime Text. Save it. 
