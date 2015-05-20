@@ -1,4 +1,4 @@
-First, this is probably OK. Don't panic. It's not your fault. The site didn't rebuild because of how [we use GitHub and "webhooks" to publish the site.](https://18f.gsa.gov/2014/11/17/taking-control-of-our-website-with-jekyll-and-webhooks/) Webhooks work by sending a small message to the website that tells it to pull the latest code down and rebuild itself. Normally that's totally cool. Sometimes if that small message is too big, the site will reject it and stop the rebuild.
+First, this is probably OK. Don't panic. It's not your fault. The site didn't rebuild because of how [we use GitHub and "webhooks" to publish the site.](https://18f.gsa.gov/2014/11/17/taking-control-of-our-website-with-jekyll-and-webhooks/) Webhooks work by sending a small message to the website that tells it to pull the latest code down and rebuild itself. Normally that's totally cool. But those messages are only as small as the pull requests. A large pull requests can turn a small message into one that is too big and the site will stop the rebuild process.
 
 Now, how to fix it. The short answer is, you need to "resend" one of the old messages that did work. Here's how to do it:
 
