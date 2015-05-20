@@ -16,5 +16,7 @@ Now, how to fix it. The short answer is, you need to "resend" one of the old mes
     ```
 
 1. Click through each hook until you find one where `branch` is either `staging` or `production`
+    It should look like this:
+    ![A webhook to hit the staging server](assets/webhook-staging.png)
 1. When you find one, click the Redeliver button at the top of the table.
 1. Wait a few seconds and refresh the website, you should see the site redeploy.
