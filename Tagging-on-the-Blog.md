@@ -19,15 +19,14 @@ Try to use one of these:
 - /developer
 - 18f
 - 18f consulting
-- 18f consulting services
-- 18f events
+- 18f consulting services (deprecated, use "18f consulting")
+- 18f events (deprecated, use "events")
 - 1is2many
-- API
+- api
 - accessibility
 - agile
 - analytics
 - anniversary
-- api
 - bechdel test
 - blog
 - careeronestop
