@@ -19,8 +19,8 @@ Try to use one of these:
 - /developer
 - 18f
 - 18f consulting
-- 18f consulting services (deprecated, use "18f consulting")
-- 18f events (deprecated, use "events")
+- 18f consulting services (depreciated, use "18f consulting")
+- 18f events (depreciated, use "events")
 - 1is2many
 - api
 - accessibility
@@ -30,12 +30,12 @@ Try to use one of these:
 - bechdel test
 - blog
 - careeronestop
-- code (deprecated, use "coding")
+- code (depreciated, use "coding")
 - coding
 - content
 - crowdwork
 - culture
-- culture change (deprecated, use "culture")
+- culture change (depreciated, use "culture")
 - dan brown
 - dap
 - day in the life
@@ -52,7 +52,7 @@ Try to use one of these:
 - eiti
 - events
 - fbopen
-- fbpoen (deprecated, use "fbopen")
+- fbpoen (depreciated, use "fbopen")
 - fec
 - federal acquisitions
 - feedback
@@ -74,7 +74,7 @@ Try to use one of these:
 - kaitlin devine
 - lean
 - longread
-- longreads (deprecated, use "longread")
+- longreads (depreciated, use "longread")
 - market research
 - midas
 - modernization
@@ -84,13 +84,13 @@ Try to use one of these:
 - opengov
 - our projects
 - peace corps
-- pif (deprecated, use "presidential innovation fellows")
+- pif (depreciated, use "presidential innovation fellows")
 - platform
 - policy
 - presentation
 - presidential innovation fellows
 - procurement
-- procurements (deprecated, use "procurement")
+- procurements (depreciated, use "procurement")
 - products
 - protosketching
 - public service
@@ -114,12 +114,12 @@ Try to use one of these:
 - usability
 - usability testing
 - usds
-- useiti (deprecated, use "eiti")
+- useiti (depreciated, use "eiti")
 - user experience
 - user research
 - user-centered design
 - ux design
 - what we learned
 - workshop
-- workshops (deprecated, use "workshop")
+- workshops (depreciated, use "workshop")
 - yearone
