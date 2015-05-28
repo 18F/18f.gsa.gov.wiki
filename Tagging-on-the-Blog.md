@@ -36,7 +36,7 @@ Try to use one of these:
 - crowdwork
 - culture
 - culture change (depreciated, use "culture")
-- dan brown
+- dan brown (do not use)
 - dap
 - day in the life
 - delivery
@@ -71,7 +71,7 @@ Try to use one of these:
 - interview
 - jekyll
 - join us
-- kaitlin devine
+- kaitlin devine (do not use)
 - lean
 - longread
 - longreads (depreciated, use "longread")
