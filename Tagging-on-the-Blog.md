@@ -13,3 +13,114 @@ Some guidelines for tagging on the blog.
     - how we work
     - tagging
     ```
+## Which tags to use?
+Try to use one of these:
+
+- /developer
+- 18f
+- 18f consulting
+- 18f consulting services
+- 18f events
+- 1is2many
+- API
+- accessibility
+- agile
+- analytics
+- anniversary
+- api
+- bechdel test
+- blog
+- careeronestop
+- code
+- coding
+- content
+- crowdwork
+- culture
+- culture change
+- dan brown
+- dap
+- day in the life
+- delivery
+- demo
+- demo day
+- department of labor
+- design
+- developer
+- devops
+- digitalgov university
+- discovery
+- diversity
+- eiti
+- events
+- fbopen
+- fbpoen
+- fec
+- federal acquisitions
+- feedback
+- foia
+- github
+- gov.uk
+- gsa
+- hackathons
+- hacking bureaucracy
+- hiring
+- how we work
+- howto
+- hsts
+- https
+- interior
+- interview
+- jekyll
+- join us
+- kaitlin devine
+- lean
+- longread
+- longreads
+- market research
+- midas
+- modernization
+- open data
+- open government
+- open source
+- opengov
+- our projects
+- peace corps
+- pif
+- platform
+- policy
+- presentation
+- presidential innovation fellows
+- procurement
+- procurements
+- products
+- protosketching
+- public service
+- request for quote
+- rfp ghostwriting
+- search
+- security
+- services
+- snippets
+- speaker series
+- success stories
+- sunshine week
+- team
+- technical
+- testing
+- the hub
+- training
+- transparency
+- tutorial
+- twitter
+- usability
+- usability testing
+- usds
+- useiti
+- user experience
+- user research
+- user-centered design
+- ux design
+- what we learned
+- workshop
+- workshops
+- yearone
