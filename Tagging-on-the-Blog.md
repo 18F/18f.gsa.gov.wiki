@@ -30,12 +30,12 @@ Try to use one of these:
 - bechdel test
 - blog
 - careeronestop
-- code
+- code (deprecated, use "coding")
 - coding
 - content
 - crowdwork
 - culture
-- culture change
+- culture change (deprecated, use "culture")
 - dan brown
 - dap
 - day in the life
@@ -52,7 +52,7 @@ Try to use one of these:
 - eiti
 - events
 - fbopen
-- fbpoen
+- fbpoen (deprecated, use "fbopen")
 - fec
 - federal acquisitions
 - feedback
@@ -74,7 +74,7 @@ Try to use one of these:
 - kaitlin devine
 - lean
 - longread
-- longreads
+- longreads (deprecated, use "longread")
 - market research
 - midas
 - modernization
@@ -84,13 +84,13 @@ Try to use one of these:
 - opengov
 - our projects
 - peace corps
-- pif
+- pif (deprecated, use "presidential innovation fellows")
 - platform
 - policy
 - presentation
 - presidential innovation fellows
 - procurement
-- procurements
+- procurements (deprecated, use "procurement")
 - products
 - protosketching
 - public service
@@ -114,12 +114,12 @@ Try to use one of these:
 - usability
 - usability testing
 - usds
-- useiti
+- useiti (deprecated, use "eiti")
 - user experience
 - user research
 - user-centered design
 - ux design
 - what we learned
 - workshop
-- workshops
+- workshops (deprecated, use "workshop")
 - yearone
