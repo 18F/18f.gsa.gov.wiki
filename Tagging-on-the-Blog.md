@@ -111,7 +111,7 @@ Try to use one of these:
 - transparency
 - tutorial
 - twitter
-- usability
+- usability (deprecated, use "usability testing")
 - usability testing
 - usds
 - useiti (depreciated, use "eiti")
