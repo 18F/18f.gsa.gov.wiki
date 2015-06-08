@@ -19,7 +19,6 @@ Try to use one of these:
 - /developer
 - 18f
 - 18f consulting
-- 18f consulting services (depreciated, use "18f consulting")
 - 18f events (depreciated, use "events")
 - 1is2many
 - api
@@ -35,7 +34,6 @@ Try to use one of these:
 - content
 - crowdwork
 - culture
-- culture change (depreciated, use "culture")
 - dan brown (do not use)
 - dap
 - day in the life
@@ -52,7 +50,6 @@ Try to use one of these:
 - eiti
 - events
 - fbopen
-- fbpoen (depreciated, use "fbopen")
 - fec
 - federal acquisitions
 - feedback
@@ -74,7 +71,6 @@ Try to use one of these:
 - kaitlin devine (do not use)
 - lean
 - longread
-- longreads (depreciated, use "longread")
 - market research
 - midas
 - modernization
@@ -90,7 +86,6 @@ Try to use one of these:
 - presentation
 - presidential innovation fellows
 - procurement
-- procurements (depreciated, use "procurement")
 - products
 - protosketching
 - public service
