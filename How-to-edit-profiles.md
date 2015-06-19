@@ -43,8 +43,6 @@ Representing someone's name is [full of nuance](http://www.kalzumeus.com/2010/06
     (Technical details: sorting happens in a language called Ruby that sorts alphabetically first by upper case then lower case, so "von Wien" would get sorted after "Zimmerman" even though `v` comes before `z` in the alphabet. According to Ruby `Z` comes before `v`)
 * `full_name`: This might also be called "display name" which is however you want your name displayed canonically, in full, in the context of the site. We currently use this to generate the name that appears below your photo and in the headline at the top of your profile. You many change this at any time.
 
-Why not just mash `first_name` and `last_name` together? There are many reasons that all trace back to the nuances of repesenting names linked at the beinning of this section. Having these discrete fields allows us to handle most of them and flexibly respond to changes if we encounter a name we can't represent at some point in the future. Some people want to be known by their first initial and middle name. Some people will have spelling errors in their last name because of the sorting problem mentioned above. Your name is central to your identity. Please do not hesitate to get in touch if we can't appropriately represent your name.
-
 Be sure to put a space after the colon and put your name in quotations.
 
 Example:
@@ -56,6 +54,8 @@ last_name: "Snodgrass"
 full_name: Tom Snodgrass
 ```
 
+> Why not just mash `first_name` and `last_name` together? There are many reasons that all trace back to the article linked at the beinning of this section. Having these discrete fields allows us to handle most of them and flexibly respond to changes if we encounter a name we can't represent at some point in the future. Some people want to be known by their first initial and middle name. Some people will have spelling errors in their last name because of the sorting problem mentioned above. Your name is central to your identity. Please do not hesitate to get in touch if we can't appropriately represent your name on the page.
+
 ### Role and team
 
 Roles and teams are based on the latest organizational chart; our goal is for consistency and structure. We understand they can't fully capture everything you do at 18F but combined with the other information in your bio, the hope is that future team members, partners agencies, and our supporters will get a good picture. These are subject to change in the future, but the #18f-site team will take guidance from the org chart for these changes. 
@@ -64,15 +64,15 @@ We won't be accepting changes to your role and team unless they are factually in
 
 ### City and State
 
-Where are you? Be as specific or general as you wish here but we want this to represent the location of your office. If you live in Winnetka but the Chicago office is where you commute to, we've listed you as Chicago. If you're not attached to an office, we're sensitive to your privacy. Feel free to leave this part blank if you like or list yourself to the nearest metro area, even if it's not where you live, for more ambiguity.
+Where are you? Be as specific or general as you wish here but we want this to represent the location of your office. If you live in Schaumberg, IL but commute to the Chicago office, we've listed you as Chicago. If you're not attached to an office, we're sensitive to your privacy. Feel free to leave this part blank if you like or list yourself by the nearest metro area, even if it's not where you live, for more ambiguity. A future iteration of the team page will likely sort team members by location. Please list a location but **only if you are comfortable doing so.**
 
-Please list your city with the full name and state with the postal code.
+List your city with the full name, no comma, and state with the postal code.
 
 Example:
 
 ```
 city: San Francisco
-state: CA
+state: C.A.
 ```
 
 ### GitHub and Twitter
