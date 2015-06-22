@@ -73,7 +73,7 @@ last_name: "Snodgrass"
 full_name: Tom Snodgrass
 ```
 
-> Why not just mash `first_name` and `last_name` together? There are many reasons that all trace back to the article linked at the beinning of this section. Having these discrete fields allows us to handle most of them and flexibly respond to changes if we encounter a name we can't represent at some point in the future. Some people want to be known by their first initial and middle name. Some people will have spelling errors in their last name because of the sorting problem mentioned above. Your name is central to your identity. Please do not hesitate to get in touch if we can't appropriately represent your name on the page.
+> Why not just mash `first_name` and `last_name` together? There are many reasons that all trace back to the article linked at the beinning of this section. Having these discrete fields allows us to respond flexibly to changes if we encounter a name we can't represent at some point in the future. Some people want to be known by their first initial and middle name. Some people will have spelling errors in their last name because of the sorting problem mentioned above. Your name is central to your identity. Please do not hesitate to get in touch if we can't appropriately represent your name on the page.
 
 #### Role and team
 
