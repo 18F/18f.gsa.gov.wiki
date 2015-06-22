@@ -4,7 +4,7 @@ If you don't have a profile make sure you've followed the [instructions for addi
 
 Profiles on the team section have two parts to be concerned about: Some frontmatter and the body text. We've tried to keep both as simple as possible, and this page will help you understand how they work together.
 
-## Frontmatter
+### Frontmatter
 
 The beginning of each profile looks like this:
 
@@ -33,7 +33,7 @@ project:
 
 This is basically a list of information about you that we use to fill in parts of the page. Let's take each piece one at a time:
 
-### Why four names?
+#### Why four names?
 
 Representing someone's name is [full of nuance](http://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/) and we need flexibility to get it right for everybody. The closest we can get is this:
 
@@ -57,13 +57,13 @@ full_name: Tom Snodgrass
 
 > Why not just mash `first_name` and `last_name` together? There are many reasons that all trace back to the article linked at the beinning of this section. Having these discrete fields allows us to handle most of them and flexibly respond to changes if we encounter a name we can't represent at some point in the future. Some people want to be known by their first initial and middle name. Some people will have spelling errors in their last name because of the sorting problem mentioned above. Your name is central to your identity. Please do not hesitate to get in touch if we can't appropriately represent your name on the page.
 
-### Role and team
+#### Role and team
 
 Roles and teams are based on the latest organizational chart; our goal is for consistency and structure. We understand they can't fully capture everything you do at 18F but combined with the other information in your bio, the hope is that future team members, partners agencies, and our supporters will get a good picture. These are subject to change in the future, but the #18f-site team will take guidance from the org chart for these changes. 
 
 We won't be accepting changes to your role and team unless they are factually incorrect.
 
-### City and State
+#### City and State
 
 Where are you? Be as specific or general as you wish here but we want this to represent the location of your office. If you live in Schaumberg, IL but commute to the Chicago office, we've listed you as Chicago. If you're not attached to an office, we're sensitive to your privacy. Feel free to leave this part blank if you like or list yourself by the nearest metro area, even if it's not where you live, for more ambiguity. A future iteration of the team page will likely sort team members by location. Please list a location but **only if you are comfortable doing so.**
 
@@ -76,7 +76,7 @@ city: San Francisco
 state: C.A.
 ```
 
-### GitHub and Twitter
+#### GitHub and Twitter
 
 We are currently linking to your GitHub and Twitter accounts _only if you explicity list them._ By listing them in your profile you are giving us permission to link to them on 18f.gsa.gov either now or in the future. Please list them without any `@` symbol.
 
@@ -87,7 +87,7 @@ twitter: xFake18Fpersonx
 github: xFake18Fpersonx
 ```
 
-### Project
+#### Project
 
 List as many or few projects as you are currently of at 18F. This can be products, guilds, workinggroups, or anything else! When you list projects be sure to use the same name they have in [the Dashboard](https://18f.gsa.gov/dashboard/). For example, instead of "OASIS" or "Discovery" list ["Discovery: OASIS Market Research Tool"](https://18f.gsa.gov/dashboard/project/discovery/). Put each project on a new line, begin with a hyphen, and put the name in quotations.
 
