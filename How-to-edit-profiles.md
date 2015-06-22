@@ -24,6 +24,7 @@ state: D.C.
 
 github: gboone
 twitter: gboone42
+email: your.email@gsa.gov
 
 project:
 - 18f.gsa.gov
