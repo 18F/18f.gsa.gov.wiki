@@ -2,9 +2,10 @@ As of June, 2015 each team member has a profile linked from 18f.gsa.gov/team/. T
 
 If you don't have a profile make sure you've followed the [instructions for adding yourself to the site](https://github.com/18f/18f.gsa.gov/#adding-yourself-to-the-site) on this repo's README. If you did all that send us a reminder in #18f-site.
 
-Profiles on the team section have two parts to be concerned about: Some frontmatter and the body text. We've tried to keep both as simple as possible, and this page will help you understand how they work together.
+Profiles on the team section have two parts to be concerned about: Some frontmatter and the body text. We've tried to keep the frontmatter as simple as possible, and this page will help you understand how they work together.
 
-### Frontmatter
+## Frontmatter
+### The gist
 
 The beginning of each profile looks like this:
 
@@ -31,7 +32,24 @@ project:
 ---
 ```
 
-This is basically a list of information about you that we use to fill in parts of the page. Let's take each piece one at a time:
+These fields are required but editable:
+```
+name
+first_name
+last_name
+full_name
+```
+
+These fields are required and not (usually) editable:
+```
+role
+team
+```
+
+All other fields are optional but highly encouraged.
+
+### The details
+The frontmatter is basically a list of information about you that we use to fill in parts of the page. Let's take each piece one at a time:
 
 #### Why four names?
 
@@ -41,7 +59,7 @@ Representing someone's name is [full of nuance](http://www.kalzumeus.com/2010/06
 * `first_name`: Recognizing that "first name" is a culturally relative term, this should be a name that represents how you are identified briefly _within the context of your own profile._ For example, on any given profile we'll list the person's blog posts and use `first_name` to fill in the heading. Feel free to change this at any time and our apologies in advane if we got it wrong.
 * `last_name`: We probably should have called this "surname" (cultural relativity, again, we apologize). We use this field _only_ to sort the names on 18f.gsa.gov/team and nothing else. One catch here is that if your surname starts with a lowercase letter, please uppercase it to maintain alphabetical sorting. We do not use this value to _display_ your name. 
     
-    (Technical details: sorting happens in a language called Ruby that sorts alphabetically first by upper case then lower case, so "von Wien" would get sorted after "Zimmerman" even though `v` comes before `z` in the alphabet. According to Ruby `Z` comes before `v`. This is the best workaround we have at the moment.)
+    (Technical details: sorting happens alphabetically first by upper case then lower case, so "von Wien" would get sorted after "Zimmerman" even though `v` comes before `z` in the alphabet. According to Ruby `Z` comes before `v`. This is the best workaround we have at the moment.)
 * `full_name`: This might also be called "display name" which is however you want your name displayed canonically, in full, in the context of the site. We currently use this to generate the name that appears below your photo and in the headline at the top of your profile. You many change this at any time.
 
 Be sure to put a space after the colon and put your name in quotations.
