@@ -24,9 +24,11 @@ All this means we need to be consistent and the formatting rules above are how w
 
 ### Redirections
 
-When we first got this site started we used the same rules but didn't rely on [Jekyll's way of generating tag archives.](https://github.com/jekyll/jekyll-archives) We did it on our own and https://18f.gsa.gov/tags/how%20we%20work was the archive for the `how we work` tag. The catch was that https://18f.gsa.gov/tags/how-we-work was _also_ a page that was an archive for anything we didn't tag correctly. Other examples are `tags/18F events` and `tags/18F Consulting` which had counterparts at: `tags/18f events` and `tags/18f consulting`. So, please, use [the list below](#which-tags-to-use) and the [formatting rules above](#formatting) as your guide for tagging posts, _not_ the contents of your `_site/tags` folder.
+When we first got this site started we used the same rules but didn't rely on [Jekyll's way of generating tag archives.](https://github.com/jekyll/jekyll-archives) We did it on our own and https://18f.gsa.gov/tags/how%20we%20work was the archive for the `how we work` tag. The catch was that https://18f.gsa.gov/tags/how-we-work was _also_ a page that was an archive for anything we didn't tag correctly. Other examples are `tags/18F events` and `tags/18F Consulting` which had counterparts at: `tags/18f events` and `tags/18f consulting`.
 
 When we fixed that problem we also set up redirects for the older URLs to go to the right place. That's why you see both `how we work` and `how-we-work` folders in the `_site` directory. One (`how we work`) is the redirect pointing to the other (`how-we-work`). We do this to make sure people with bookmarks, other sites, and search engines all get to the right place. To see how we do it, check out [this pull request](https://github.com/18F/18f.gsa.gov/pull/921) which added the redirects and the [`jekyll-redirect-from` plugin](https://github.com/jekyll/jekyll-redirect-from) we use to make it happen.
+
+With that in mind, please, use [the list below](#which-tags-to-use) and the [formatting rules above](#formatting) as your guide for tagging posts, _not_ the contents of your `_site/tags` folder.
 
 ## Which tags to use?
 Try to use one of these:
