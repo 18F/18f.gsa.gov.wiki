@@ -3,7 +3,7 @@ Some guidelines for tagging on the blog.
 ## Formatting
 
 - use all lower case tag names, even for proper nouns and acronyms (i.e. "18F" should be "18f", "GSA" should be "gsa"). We format them when we generate the site.
-- *separate words with spaces* not dashes or underscores ("the hub" not "the-hub" or "the_hub")
+- *separate words with spaces* not dashes or underscores (**correct example:** "the hub", **incorrect examples:** "the-hub" or "the_hub")
 - numbers are allowed
 - list them like this:
     
