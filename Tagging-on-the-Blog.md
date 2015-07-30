@@ -36,7 +36,7 @@ Try to use one of these:
 - /developer
 - 18f
 - 18f consulting
-- 18f events (depreciated, use "events")
+- 18f events (deprecated, use "events")
 - 1is2many
 - api
 - accessibility
@@ -46,7 +46,7 @@ Try to use one of these:
 - bechdel test
 - blog
 - careeronestop
-- code (depreciated, use "coding")
+- code (deprecated, use "coding")
 - coding
 - content
 - crowdwork
@@ -97,7 +97,7 @@ Try to use one of these:
 - opengov
 - our projects
 - peace corps
-- pif (depreciated, use "presidential innovation fellows")
+- pif (deprecated, use "presidential innovation fellows")
 - platform
 - policy
 - presentation
@@ -126,12 +126,12 @@ Try to use one of these:
 - usability (deprecated, use "usability testing")
 - usability testing
 - usds
-- useiti (depreciated, use "eiti")
+- useiti (deprecated, use "eiti")
 - user experience
 - user research
 - user-centered design
 - ux design
 - what we learned
 - workshop
-- workshops (depreciated, use "workshop")
+- workshops (deprecated, use "workshop")
 - yearone
