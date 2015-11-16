@@ -1,4 +1,4 @@
-When contributing to 18f.gsa.gov, we typically work on branches off of the main repo: not forks. What does this mean?
+When contributing to 18f.gsa.gov, we typically work on branches off of the main repo, not forks. What does this mean?
 
 1. [If you work for 18F](#if-you-work-for-18f)
 1. [After your first commit](#after-your-first-commit)
