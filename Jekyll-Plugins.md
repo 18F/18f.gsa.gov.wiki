@@ -94,3 +94,18 @@ file](https://github.com/18F/18f.gsa.gov/blob/staging/_plugins/dashboard.rb)
 at _data/projects.yml. Data from each project listed there is added to the
 page object at generation time and available to [the dashboard
 layout](https://github.com/18F/18f.gsa.gov/blob/staging/_layouts/dashboard.html).
+
+## Jekyll Community
+
+- 'jekyll-sitemap: Generates a sitemap for Google Webmaster Tools
+- gem 'jekyll-archives': Auto-generates archives for posts by date, tag,
+  and category
+- 'jekyll-paginate': Creates an archive page for each set of _x_ posts.
+- 'jekyll-redirect-from': Allows us to create redirects when renaming a
+  post published with the incorrect name or date, or when changing the name
+  of a popular page or tag.
+- 'jekyll_frontmatter_tests': Allows us to define tests for each document
+  type. (Technically we wrote this but it's a gem.)
+- 'jekyll-feed': Creates a standard RSS feed for the blog.
+
+
