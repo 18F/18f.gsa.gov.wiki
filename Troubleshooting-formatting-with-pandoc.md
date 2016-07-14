@@ -13,3 +13,4 @@ Pandoc does a few strange things when converting, though, and you'll want to che
 - [ ] Replace all [* with [
 - [ ] Replace all *] with ]
 - [ ] Add or remove `image` from frontmatter
+- [ ] Words that put a space before the close of markdown artifacts. Jekyll will not render `**this statement **` as bold. It will render it as _\*this statement \*_
