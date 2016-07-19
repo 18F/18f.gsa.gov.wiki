@@ -1,4 +1,6 @@
-1. First download the draft as a docx file.
+The fastest way to convert a Google Doc is to use a command line tool called [Pandoc](http://pandoc.org/). While it does require using the Terminal, it's pretty easy to use if you follow these directions. If you don't have it installed, you should [install it now](http://pandoc.org/installing.html) — and don't worry about the extra instructions for PDF output.
+
+1. First download the draft as a docx file. (In the Google Doc, click File > Download as… and choose "Microsoft Word (.docx)"
 1. Create a new branch
 1. Create a new post in `_posts` with a filename like `yyyy-mm-dd-slug-of-your-post-title.md`
 1. Convert the post from docx to markdown with pandoc `pandoc -f docx -t markdown ~/Downloads/Title-of-the-downloaded-file.docx | pbcopy` (This will "copy" the markdown onto your computer's clipboard).
@@ -10,7 +12,7 @@
     1. Click the arrow next to "(edit)" then the arrow next to "Images"
     1. Find the photo you need. Right click on it and choose "Open image in new tab" on the image you want to download
     1. In the new tab that opens, save the image (cmd + s) to `assets/blog/<slug-for-your-post>/<filename.jpg/png>` where `slug-for-your-post` reflects the title of your post and `filename` is a descriptive name of the image.
-1. Open the post and check for mistakes
+1. Open the post and [check for mistakes made in the conversion](https://github.com/18F/18f.gsa.gov/wiki/Troubleshooting-formatting-with-pandoc)
 1. Make sure internal links are prefixed with `{{ site.baseurl }}`
 1. Run `./go serve` to build the site locally, open a browser at http://localhost:4000 to preview it for yourself
 1. Commit and push your branch to GitHub and you should see a preview at `https://federalist.18f.gov/18F/18f.gsa.gov/<your-branch>` in a few minutes. `your-branch` is the same branch name you used when you created the branch
