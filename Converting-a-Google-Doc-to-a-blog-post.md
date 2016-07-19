@@ -3,14 +3,13 @@ The fastest way to convert a Google Doc is to use a command line tool called [Pa
 1. First download the draft as a docx file. (In the Google Doc, click File > Download as… and choose "Microsoft Word (.docx)"
 1. Create a new branch
 1. Create a new post in `_posts` with a filename like `yyyy-mm-dd-slug-of-your-post-title.md`
-1. Convert the post from docx to markdown with pandoc `pandoc -f docx -t markdown ~/Downloads/Title-of-the-downloaded-file.docx | pbcopy` (This will "copy" the markdown onto your computer's clipboard).
+1. Convert the post from docx to markdown with pandoc `pandoc -f docx -t markdown ~/Downloads/Title-of-the-downloaded-file.docx | pbcopy` (This will "copy" the markdown to your computer's clipboard).
 1. Paste (cmd + v) the post into the post file
 1. Download the images from the Google Doc
     1. Open the inspector (cmd + i)
     1. Click on the "Resources" tab
-    1. In the left hand panel, click the arrow next to "Frames"
-    1. Click the arrow next to "(edit)" then the arrow next to "Images"
-    1. Find the photo you need. Right click on it and choose "Open image in new tab" on the image you want to download
+    1. In the left hand panel, click the arrow next to "Frames," then the arrow next to "(edit)" and then "Images."
+    1. Find the photo you need. Right click on it and choose "Open image in new tab" on the image you want to download.
     1. In the new tab that opens, save the image (cmd + s) to `assets/blog/<slug-for-your-post>/<filename.jpg/png>` where `slug-for-your-post` reflects the title of your post and `filename` is a descriptive name of the image.
 1. Open the post and [check for mistakes made in the conversion](https://github.com/18F/18f.gsa.gov/wiki/Troubleshooting-formatting-with-pandoc)
 1. Make sure internal links are prefixed with `{{ site.baseurl }}`
