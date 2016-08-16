@@ -13,7 +13,7 @@ Pandoc does a few strange things when converting, though, and you'll want to che
 - [ ] Replace all [* with [
 - [ ] Replace all *] with ]
 - [ ] Add or remove `image` from frontmatter
-- [ ] Words that put a space before the close of markdown artifacts. Jekyll will not render `**this statement **` as bold. It will render it like: _\*this statement \*_ instead. The following regular expression should catch this: `\w[.,?] \*` (Click the .* button in Atom to enable Regex searching.)
+- [ ] Words that put a space before the close of markdown artifacts. Jekyll will not render `**this statement **` as bold. It will render it like: _\*this statement \*_ instead. The following regular expression should catch most of these: `\w\s\*|\w[.,?]\s\*` (Click the .* button in Atom to enable Regex searching.)
 - [ ] Sometimes links are converted where each word is linked individually: `[like](https://18f.gsa.gov) [this](https://18f.gsa.gov)`, instead of `[like this](https://18f.gsa.gov)`
 - [ ] Bulleted lists where the list item text is too long gets rendered like this:
     
