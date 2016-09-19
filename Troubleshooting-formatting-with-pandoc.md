@@ -1,4 +1,4 @@
-To get a docx to markdown you can run pandoc `pandoc -f docx -t markdown /path/to/draft.docx >
+To get a docx to markdown you can run pandoc `pandoc -f docx -t markdown --atx-headers /path/to/draft.docx >
   _posts/201x-mm-dd-post-slug.md`
 
 Pandoc does a few strange things when converting, though, and you'll want to check all these things before publishing.
