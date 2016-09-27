@@ -77,7 +77,7 @@ You're done!
 
 When you are finished editing (or whenever you're ready for feedback from others) go to <https://github.com/18f/18f.gsa.gov/pull/new>, click the "compare" button. 
 
-On this screen you should see two dropdown buttons, one that reads "base: **staging**" and another that reads "compare: **staging**". _Base_ is the name of the branch you want your changes to go to and _compare_ is the name of the branch where your changes are. **To submit your changes,** click "compare" and choose your branch.
+On this screen you should see two dropdown buttons, one that reads "base: **master**" and another that reads "compare: **master**". _Base_ is the name of the branch you want your changes to go to and _compare_ is the name of the branch where your changes are. **To submit your changes,** click "compare" and choose your branch.
 
 Notify the appropriate authors and the #blog channel about your changes and request that someone else complete the merge. You can also notify the entire blog team by writing @18F/blog.
 
