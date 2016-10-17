@@ -1,3 +1,4 @@
+* [Wiki home](wiki)
 * [Project hypotheses](Project-hypotheses)
 * Blog how-tos and what-ifs
     - [Converting a Google doc to a blog post](Converting-a-Google-Doc-to-a-blog-post)
