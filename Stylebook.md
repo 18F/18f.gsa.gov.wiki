@@ -1,1 +1,0 @@
-[See the 18F Content Guide](https://pages.18f.gov/content-guide/)
