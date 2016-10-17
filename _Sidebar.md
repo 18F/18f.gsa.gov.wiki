@@ -1,4 +1,4 @@
-* [Wiki home]()
+* [Wiki home](/)
 * [Project hypotheses](Project-hypotheses)
 * Blog and Git how-tos and what-ifs
     - [Converting a Google doc to a blog post](Converting-a-Google-Doc-to-a-blog-post)
