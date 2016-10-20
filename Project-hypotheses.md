@@ -3,7 +3,7 @@
 - finding clearer ways to explain what we do and what we sell
 - showcasing projects we've worked on, including visual examples of our past work
 
-will result in **people understanding how 18F might be able to help them**  
+will result in **people understanding how 18F might be able to help them**. 
 
 We will know we are right when **user research and emails to intake show that people understand what we do**.
 
@@ -14,9 +14,7 @@ We will know we are right when **user research and emails to intake show that pe
 - finding clearer ways to explain what we do
 - testimonials from partners in the context of case studies
 
-will result in…
-
-- people both within GSA and in other agencies being able to explain what we do
+will result in **people both within GSA and in other agencies being able to explain what we do**.
 
 We will know we are right when…
 
