@@ -1,5 +1,6 @@
 * [Wiki home](https://github.com/18F/18f.gsa.gov/wiki)
 * [Project hypotheses](Project-hypotheses)
+* [Content hypothesis](Content-hypothesis)
 * Blog and Git how-tos and what-ifs
     - [Converting a Google doc to a blog post](Converting-a-Google-Doc-to-a-blog-post)
     - [Tagging on the blog](Tagging-on-the-Blog)
