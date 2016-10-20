@@ -14,7 +14,7 @@ We will know we are right when **user research and emails to intake show that pe
 - finding clearer ways to explain what we do
 - testimonials from partners in the context of case studies
 
-will result in **people both within GSA and in other agencies being able to explain what we do**.
+will result in **people within GSA and in other agencies being able to explain what we do**.
 
 We will know we are right when…
 
