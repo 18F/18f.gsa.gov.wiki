@@ -10,19 +10,19 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
 
 We're currently working on the following recommendations based on our research:
 
-[Try featuring a different project on the homepage, with more keywords about 18F’s work.](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#1-try-featuring-a-different-project-on-the-homepage-with-more-keywords-about-18fs-work)
+**[Try featuring a different project on the homepage, with more keywords about 18F’s work.](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#1-try-featuring-a-different-project-on-the-homepage-with-more-keywords-about-18fs-work)**
 
 - See [release FestiveFjord](https://github.com/18F/18f.gsa.gov/releases/tag/FestiveFjord) for new fec.gov feature
 
-[Revise introductory language about 18F to use plain language and avoid tech jargon.](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#2-revise-the-introductory-paragraphs-about-18f-to-use-plain-language-and-avoid-tech-jargon)
+**[Revise introductory language about 18F to use plain language and avoid tech jargon.](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#2-revise-the-introductory-paragraphs-about-18f-to-use-plain-language-and-avoid-tech-jargon)**
 
 - tag: `theme:about-18F`
 - See [release FestiveFjord](https://github.com/18F/18f.gsa.gov/releases/tag/FestiveFjord) for revised language on the homepage
 
-[Provide examples of how 18F worked with agencies to solve their problems.](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#3-provide-examples-of-how-18f-worked-with-agencies-to-solve-their-problems)
+**[Provide examples of how 18F worked with agencies to solve their problems.](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#3-provide-examples-of-how-18f-worked-with-agencies-to-solve-their-problems)**
 
 - tag: `theme:project-pages`
 
-[Clarify the intake process and tell people what to expect after emailing 18F.](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#4-clarify-the-intake-process-and-tell-people-what-to-expect-after-emailing-18f)
+**[Clarify the intake process and tell people what to expect after emailing 18F.](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#4-clarify-the-intake-process-and-tell-people-what-to-expect-after-emailing-18f)**
 
-[Move crucial guides — particularly ones that potential partners need to understand — into the 18F website.](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#5-move-crucial-guides--particularly-ones-that-potential-partners-need-to-understand--into-the-18f-website)
+**[Move crucial guides — particularly ones that potential partners need to understand — into the 18F website.](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#5-move-crucial-guides--particularly-ones-that-potential-partners-need-to-understand--into-the-18f-website)**
