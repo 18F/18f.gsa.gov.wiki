@@ -8,7 +8,7 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
 
 ## Current work and project hypotheses
 
-We're currently working on the following recommendations based on our research:
+### Based on user research
 
 **[Try featuring a different project on the homepage, with more keywords about 18F’s work.](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#1-try-featuring-a-different-project-on-the-homepage-with-more-keywords-about-18fs-work)**
 
@@ -26,3 +26,9 @@ We're currently working on the following recommendations based on our research:
 **[Clarify the intake process and tell people what to expect after emailing 18F.](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#4-clarify-the-intake-process-and-tell-people-what-to-expect-after-emailing-18f)**
 
 **[Move crucial guides — particularly ones that potential partners need to understand — into the 18F website.](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#5-move-crucial-guides--particularly-ones-that-potential-partners-need-to-understand--into-the-18f-website)**
+
+### Other priorities
+
+**Support 18F transparency** in order to build trust, both within and outside of government.
+
+**Make the site maintainable for a small team.** This means that the content, design, and code of the site should be as resilient as possible, and built for the long run.
