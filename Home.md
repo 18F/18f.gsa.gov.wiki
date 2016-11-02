@@ -9,6 +9,8 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
 
 ## Current work and project hypotheses
 
+This section is an experiment in showing what we're working on right now. This section might change as we figure out what's useful to put here.
+
 ### Based on user research
 
 **[Try featuring a different project on the homepage, with more keywords about 18F’s work.](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#1-try-featuring-a-different-project-on-the-homepage-with-more-keywords-about-18fs-work)**
