@@ -25,7 +25,7 @@ text: Hire 18F
 href: pages/hire.md
 permalink: /hire/
 in_menu: true
-in_drawer: true
+in_drawer: false
 in_footer: true
 ```
 
