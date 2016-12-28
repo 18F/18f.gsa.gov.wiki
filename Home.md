@@ -13,10 +13,13 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
 ### First up / MVP
 
 1. Reorganizing the homepage will make it quicker for users to understand who we are
-    - Changing hero to "about" statement [link will go to "what we deliver"]
-    - Linking to 2 project pages
-    - Call to action that links to "Hire 18f"
+    - [Changing hero to "about" statement [link will go to "what we deliver"]](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#say-who-we-are-first-and-feature-several-projects-instead-of-one)
+    - [Linking to 2 project pages](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#write-plain-language-summaries-of-past-projects-and-make-them-easy-to-find)
+    - [Call to action that links to "Hire 18f"](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#clarify-the-call-to-action-invite-users-to-contact-us-with-inquiries)
     - Remove "what we deliver" section with icons
+2. Introducing new categories of projects (from Outreach/Communications work) will help partners understand what we do
+    - Frame our work as "helping agencies improve public-facing services, implement new laws or mandates, or improve internal systems"
+    - Use these categories in all places where we explain what we do or feature projects
 2. Improving the "what we deliver" page will help partners understand what we do
     - Dependency: at least 3 project pages
     - Re-write "what we deliver" content to introduce project pages
