@@ -7,6 +7,7 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
 * Our [project hypotheses](Project-hypotheses) document why we're doing what we're doing, and what we're hoping to accomplish.
 * For more about how to contribute to the site, see our [contributing guidelines](https://github.com/18F/18f.gsa.gov/blob/master/CONTRIBUTING.md).
 * [Helpful thread on analytics](https://github.com/18F/18f.gsa.gov/issues/2014)
+* [Experience principles](https://github.com/18F/18f.gsa.gov/wiki/Experience-principles) to follow when designing for our partners. 
 
 ## Core hypotheses / current work
 
