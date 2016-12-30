@@ -1,5 +1,3 @@
-# Experience principles
-
 **Build trust.**
 * Draw on experience, but be honest if we don’t have it.
 * Help partners move to the next step instead of telling them how far the finish line is.
