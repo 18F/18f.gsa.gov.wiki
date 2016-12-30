@@ -1,2 +1,0 @@
-1. 18F is user-centered, and our users are our customers. This means partners and potential partners should not have to understand our internal organization in order to work with us successfully.
-2. We support our partners' missions. They are the heroes, we're the sidekicks.
