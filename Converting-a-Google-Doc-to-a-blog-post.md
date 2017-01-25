@@ -24,8 +24,11 @@ Alternative pandoc commands:
 
 Shortcut flow (requires the alias above):
 
+1. Download the Google Doc as a docx file
+1. Pull new changes from `master` and create a new branch off of it
 1. Open the docx file in Word or LibreOffice, copy the frontmatter from the docx and run `pbpaste > _posts/yyyy-mm-dd-title-slug.md`. Then save the docx and run pandoc.
 1. Run `pandocmd /path/to/draft.docx >> _/posts/yyyy-mm-dd-title-slug.md`
 1. Open the post in Atom and check for [conversion errors](https://github.com/18F/18f.gsa.gov/wiki/Troubleshooting-formatting-with-pandoc).
-
+1. Download images from the Google Doc (See above)
+1. Commit and push to publish to a Federalist preview
 
