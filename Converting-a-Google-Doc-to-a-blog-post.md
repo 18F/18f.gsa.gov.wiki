@@ -23,6 +23,7 @@ Alternative pandoc commands:
 
 
 Shortcut flow (requires the alias above):
+
 1. Open the docx file in Word or LibreOffice, copy the frontmatter from the docx and run `pbpaste > _posts/yyyy-mm-dd-title-slug.md`. Then save the docx and run pandoc.
 1. Run `pandocmd /path/to/draft.docx >> _/posts/yyyy-mm-dd-title-slug.md`
 1. Open the post in Atom and check for [conversion errors](https://github.com/18F/18f.gsa.gov/wiki/Troubleshooting-formatting-with-pandoc).
