@@ -19,3 +19,12 @@ The fastest way to convert a Google Doc is to use a command line tool called [Pa
 Alternative pandoc commands:
 * `pandoc -f docx -t markdown ~/Downloads/Title-of-the-downloaded-file.docx > _posts/yyyy-mm-dd-slug-of-your-post-title.md` will convert the post and stick the resulting markdown into a new file (saves you the "paste" step above).
 * Pandoc supports many input formats, if for some reason you don't have a docx, you might be able to still use pandoc to convert to markdown.
+* You can create an alias in your Terminal so that you always get the pandoc command right. Open `~/.zshrc` and add this somewhere near the end. `alias pandocmd="pandoc -f docx -t markdown --atx-headers"`. Now when you need to convert a file, you type `pandocmd /path/to/draft.docx >> _/posts/yyyy-mm-dd-title-slug.md` and your terminal fills in the rest.
+
+
+Shortcut flow (requires the alias above):
+1. Open the docx file in Word or LibreOffice, copy the frontmatter from the docx and run `pbpaste > _posts/yyyy-mm-dd-title-slug.md`. Then save the docx and run pandoc.
+1. Run `pandocmd /path/to/draft.docx >> _/posts/yyyy-mm-dd-title-slug.md`
+1. Open the post in Atom and check for [conversion errors](https://github.com/18F/18f.gsa.gov/wiki/Troubleshooting-formatting-with-pandoc).
+
+
