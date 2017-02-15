@@ -19,9 +19,12 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
     - Consider organizing by problem type
     - List of partners
     - Add call to action 
-2. [Telling users what to expect when they contact us](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#tell-users-what-to-expect-after-they-contact-us) will make the business development process smoother
-3. [Changing the "Hire 18F" and "Join 18F" nav labels](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#smaller-findings-and-notes) will make people less confused about which is which
-4. [Creating an "About 18F" page](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#create-an-about-page-to-clarify-what-18f-is-and-our-relationship-to-gsa) will help build trust with federal parters by clarifying who we are and how we work
+2. [Telling users what to expect when they contact us](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#tell-users-what-to-expect-after-they-contact-us)  
+...will make the business development process smoother
+3. [Changing the "Hire 18F" and "Join 18F" nav labels](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#smaller-findings-and-notes)   
+...will make people less confused about which is which
+4. [Creating an "About 18F" page](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#create-an-about-page-to-clarify-what-18f-is-and-our-relationship-to-gsa)  
+...will help build trust with federal parters by clarifying who we are and how we work
 
 ### Recent work
 
