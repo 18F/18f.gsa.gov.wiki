@@ -13,12 +13,8 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
 
 ### Up next
 
-1. [Improving the "what we deliver" page](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#write-plain-language-summaries-of-past-projects-and-make-them-easy-to-find) will help partners understand what we do
-    - Dependency: at least 3 project pages
-    - Re-write "what we deliver" content to introduce project pages
-    - Consider organizing by problem type
-    - List of partners
-    - Add call to action 
+1. [Improving the "what we deliver" page](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#write-plain-language-summaries-of-past-projects-and-make-them-easy-to-find)  
+...will help partners understand what we do
 2. [Telling users what to expect when they contact us](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#tell-users-what-to-expect-after-they-contact-us)  
 ...will make the business development process smoother
 3. [Changing the "Hire 18F" and "Join 18F" nav labels](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#smaller-findings-and-notes)   
