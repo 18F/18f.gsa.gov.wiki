@@ -2,7 +2,7 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
 
 ## Key documents
 
-* Our design work and interaction with partners is guided by [experience principles](https://github.com/18F/18f.gsa.gov/wiki/Experience-principles). 
+* Design work and interaction with partners is guided by [experience principles](https://github.com/18F/18f.gsa.gov/wiki/Experience-principles). 
 * We store research materials in the [research branch](https://github.com/18F/18f.gsa.gov/tree/research), organized by sprint name.
 * For editorial style, we follow the [18F Content Guide](https://pages.18f.gov/content-guide/).
 * Our [project hypotheses](Project-hypotheses) document what we're doing, and why.
