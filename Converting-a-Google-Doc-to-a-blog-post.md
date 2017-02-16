@@ -13,8 +13,8 @@ The fastest way to convert a Google Doc is to use a command line tool called [Pa
     1. In the new tab that opens, save the image (cmd + s) to `assets/blog/<slug-for-your-post>/<filename.jpg/png>` where `slug-for-your-post` reflects the title of your post and `filename` is a descriptive name of the image.
 1. Open the post and [check for mistakes made in the conversion](https://github.com/18F/18f.gsa.gov/wiki/Troubleshooting-formatting-with-pandoc)
 1. Make sure internal links are prefixed with `{{ site.baseurl }}`
-1. Run `./go serve` to build the site locally, open a browser at http://localhost:4000 to preview it for yourself
-1. Commit and push your branch to GitHub and you should see a preview at `https://federalist.18f.gov/18F/18f.gsa.gov/<your-branch>` in a few minutes. `your-branch` is the same branch name you used when you created the branch
+1. Run `./serve` to build the site locally, open a browser at http://localhost:4000/site to preview it for yourself
+1. Commit and push your branch to GitHub and you should see a preview at `https://federalist.fr.cloud.gov/preview/18f/18f.gsa.gov/<your-branch>` in a few minutes. `your-branch` is the same branch name you used when you created the branch
 
 Alternative pandoc commands:
 * `pandoc -f docx -t markdown ~/Downloads/Title-of-the-downloaded-file.docx > _posts/yyyy-mm-dd-slug-of-your-post-title.md` will convert the post and stick the resulting markdown into a new file (saves you the "paste" step above).
