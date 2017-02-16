@@ -31,107 +31,112 @@ When we fixed that problem we also set up redirects for the older URLs to go to 
 With that in mind, please, use [the list below](#which-tags-to-use) and the [formatting rules above](#formatting) as your guide for tagging posts, _not_ the contents of your `_site/tags` folder.
 
 ## Which tags to use?
-Try to use one of these:
+Try to use [one of these](https://github.com/18F/18f.gsa.gov/blob/master/tests/schema/tags.yml) _(lasts edited Feb. 16th, 2017)_:
 
-- /developer
 - 18f
-- 18f consulting
-- 18f events (deprecated, use "events")
-- 1is2many
-- api
+- 18f.gsa.gov
 - accessibility
+- acquisition services
+- agency work
 - agile
-- analytics
-- anniversary
-- bechdel test
-- blog
-- careeronestop
-- code (deprecated, use "coding")
-- coding
-- content
-- crowdwork
+- agile bpa
+- analytics.usa.gov
+- api
+- best practices
+- c2
+- calc
+- cloud.gov
+- code.gov
+- collaboration tools
+- college scorecard
+- communicart
+- communication tools and practices
+- content design
 - culture
-- dan brown (do not use)
-- dap
+- culture change
+- data access
+- data act
 - day in the life
-- delivery
-- demo
 - demo day
+- department of commerce
 - department of labor
 - design
-- developer
 - devops
-- digitalgov university
-- discovery
-- diversity
-- eiti
+- digital acquisition accelerator
+- digital services movement
+- digitalgov community
+- discovery.gsa.gov
+- distributed
+- education
+- environmental protection agency
+- eregulations
+- evangelism
 - events
+- every kid in a park
 - fbopen
-- fec
-- federal acquisitions
-- feedback
+- fec.gov
+- federal front door
+- federalist
 - foia
-- github
+- general services administration
 - gov.uk
-- gsa
+- guides
 - hackathons
-- hacking bureaucracy
+- health and human services
 - hiring
 - how we work
-- howto
-- hsts
 - https
-- interior
+- hub
+- identity
 - interview
 - jekyll
 - join us
-- kaitlin devine (do not use)
-- lean
-- longread
-- market research
+- lessons learned
+- machine learning
+- micro-purchase platforms
 - midas
-- modernization
+- modern practices
+- modular contracting
+- myusa
+- navy reserve
+- national technical information service
+- navy reserve
+- onboarding
 - open data
 - open government
+- open opportunities
 - open source
-- opengov
-- our projects
 - peace corps
-- pif (deprecated, use "presidential innovation fellows")
-- platform
-- policy
-- presentation
+- platforms
 - presidential innovation fellows
+- product
 - procurement
-- products
-- protosketching
-- public service
-- request for quote
+- public buildings service
+- pulse.cio.gov
 - rfp ghostwriting
-- search
+- second anniversary
 - security
-- services
-- snippets
 - speaker series
-- success stories
-- sunshine week
-- team
-- technical
+- staff profiles
+- state and local practice
+- talent
+- technical debt
+- technical guides
+- technology transformation service
 - testing
-- the hub
+- tools you can use
 - training
+- transformation services
 - transparency
-- tutorial
-- twitter
-- usability (deprecated, use "usability testing")
-- usability testing
-- usds
-- useiti (deprecated, use "eiti")
-- user experience
+- treasury
+- u.s. digital service
+- u.s. geological survey
+- usability
+- uscis
+- useiti
 - user research
 - user-centered design
-- ux design
-- what we learned
+- video
+- vote.usa.gov
+- web design standards
 - workshop
-- workshops (deprecated, use "workshop")
-- yearone
