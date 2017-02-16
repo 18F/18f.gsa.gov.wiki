@@ -31,7 +31,7 @@ When we fixed that problem we also set up redirects for the older URLs to go to 
 With that in mind, please, use [the list below](#which-tags-to-use) and the [formatting rules above](#formatting) as your guide for tagging posts, _not_ the contents of your `_site/tags` folder.
 
 ## Which tags to use?
-Try to use [one of these](https://github.com/18F/18f.gsa.gov/blob/master/tests/schema/tags.yml) _(lasts edited Feb. 16th, 2017)_:
+Try to use one of the tags below _(last updated Feb. 16th, 2017)_. **[The most current version of this list lives here](https://github.com/18F/18f.gsa.gov/blob/master/tests/schema/tags.yml)**.
 
 - 18f
 - 18f.gsa.gov
