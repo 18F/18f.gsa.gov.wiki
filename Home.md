@@ -25,6 +25,7 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
 - Creating an "About 18F" page ([release 1.1.8](https://github.com/18F/18f.gsa.gov/releases/tag/1.1.8))  
 ...will help build trust with federal parters by clarifying who we are and how we work
     - [Create an "about" page to clarify what 18F is and our relationship to GSA](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#create-an-about-page-to-clarify-what-18f-is-and-our-relationship-to-gsa)
+    - This page also includes a `For press` section, which allowed us to retire the outdated `/press` page
 - Improving the project page layout ([release 1.1.8](https://github.com/18F/18f.gsa.gov/releases/tag/1.1.8))  
 ...will help users understand quickly that these are examples of past projects, as well as offering better metadata and clearer calls to action
     - [Write plain-language summaries of past projects and make them easy to find](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#write-plain-language-summaries-of-past-projects-and-make-them-easy-to-find)
