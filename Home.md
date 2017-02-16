@@ -30,14 +30,12 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
 ...will help users understand quickly that these are examples of past projects, as well as offering better metadata and clearer calls to action
     - [Write plain-language summaries of past projects and make them easy to find](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#write-plain-language-summaries-of-past-projects-and-make-them-easy-to-find)
     - Add metadata column to hold quote, links, resources, and lists of partner agencies; explicit CTA at bottom of the page; 3 featured blog posts; smaller image, to be more tolerant of lower-quality images
+    - Initial project pages were in [release KuriousKettle](https://github.com/18F/18f.gsa.gov/releases/tag/KuriousKettle)
 - Reorganizing the homepage ([release 1.1.5](https://github.com/18F/18f.gsa.gov/releases/tag/1.1.5))  
 ...will make it quicker for users to understand who we are
     - [Say who we are first, and feature several projects instead of one](hhttps://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#say-who-we-are-first-and-feature-several-projects-instead-of-one)
     - [Clarify the call to action: invite users to contact us with inquiries](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#clarify-the-call-to-action-invite-users-to-contact-us-with-inquiries)
     - [Testing in this round of research](https://github.com/18F/18f.gsa.gov/tree/research/research/5-sprint-especialesker)
-- [Write plain-language summaries of past projects and make them easy to find](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#write-plain-language-summaries-of-past-projects-and-make-them-easy-to-find) ([release KuriousKettle](https://github.com/18F/18f.gsa.gov/releases/tag/KuriousKettle) and others)
-    - Initially linked from the homepage and `What we deliver` pages
-    - Will be linked as cards on redesigned `What we deliver` page
 - Introducing new categories of projects ([introduced on the homepage in release 1.1.5](https://github.com/18F/18f.gsa.gov/releases/tag/1.1.5))  
 ...will help partners understand what we do 
     - Based on Outreach/Comms research
