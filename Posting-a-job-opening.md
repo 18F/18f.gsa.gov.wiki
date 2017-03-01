@@ -1,0 +1,1 @@
+To post a new job opening, create a markdown file in the `_join/open-positions/` folder and copy one of the sample postings to get started.
