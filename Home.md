@@ -13,16 +13,20 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
 
 ### Up next
 
-1.   
-
-2. [Telling users what to expect when they contact us](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#tell-users-what-to-expect-after-they-contact-us)  
+- [Telling users what to expect when they contact us](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#tell-users-what-to-expect-after-they-contact-us)  
 ...will make the business development process smoother
-3. [Changing the "Hire 18F" and "Join 18F" nav labels](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#smaller-findings-and-notes)   
-...will make people less confused about which is which
 
 ### Recent work
 
-- [Improving the "what we deliver" page](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#write-plain-language-summaries-of-past-projects-and-make-them-easy-to-find) ([release 1.2.0](https://github.com/18F/18f.gsa.gov/releases/tag/1.2.0))  
+- Changing "Hire 18F" to "Contact" ([release 1.2.0](https://github.com/18F/18f.gsa.gov/releases/tag/1.2.0))  
+...will make the pathway clearer for potential partners, and reduce confusion
+    - [The Hire and Join sections are confusingly named](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#smaller-findings-and-notes)   
+    - We also redesigned this page to feel more like a call to action and offer alternate contact info for media and general inquiries
+- Moving "Joining 18F" content into the site ([release 1.2.0](https://github.com/18F/18f.gsa.gov/releases/tag/1.2.0))  
+...will reduce confusion for potential applicants and reduce the number of users who hit a dead end looking for open positions
+    - It's now clearer when we don't have open positions
+    - This content has also been revised and updated for voice, tone, and accuracy
+- Improving the "what we deliver" page ([release 1.2.0](https://github.com/18F/18f.gsa.gov/releases/tag/1.2.0))  
 ...will help partners understand what we do by directing them to project pages
 - Creating an "About 18F" page ([release 1.1.8](https://github.com/18F/18f.gsa.gov/releases/tag/1.1.8))  
 ...will help build trust with federal parters by clarifying who we are and how we work
@@ -46,9 +50,3 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
 ...will help people feel confident reaching out to us for potential work
     - [Clarify the intake process and tell people what to expect after emailing 18F](https://github.com/18F/18f.gsa.gov/blob/research/research/2-sprint-festivefjord/festivefjord-research-synthesis.md#4-clarify-the-intake-process-and-tell-people-what-to-expect-after-emailing-18f)
     - [Preliminary research results](https://github.com/18F/18f.gsa.gov/blob/research/research/4-sprint-precipitouspingo/precipitouspingo-update.md)
-
------
-
-Also next up / ideas:
-
-- Update Join 18F content to be clearer about our hiring status
