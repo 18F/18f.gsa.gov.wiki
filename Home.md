@@ -13,8 +13,8 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
 
 ### Up next
 
-1. [Improving the "what we deliver" page](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#write-plain-language-summaries-of-past-projects-and-make-them-easy-to-find)  
-...will help partners understand what we do
+1.   
+
 2. [Telling users what to expect when they contact us](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#tell-users-what-to-expect-after-they-contact-us)  
 ...will make the business development process smoother
 3. [Changing the "Hire 18F" and "Join 18F" nav labels](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#smaller-findings-and-notes)   
@@ -22,6 +22,8 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
 
 ### Recent work
 
+- [Improving the "what we deliver" page](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#write-plain-language-summaries-of-past-projects-and-make-them-easy-to-find) ([release 1.2.0](https://github.com/18F/18f.gsa.gov/releases/tag/1.2.0))  
+...will help partners understand what we do by directing them to project pages
 - Creating an "About 18F" page ([release 1.1.8](https://github.com/18F/18f.gsa.gov/releases/tag/1.1.8))  
 ...will help build trust with federal parters by clarifying who we are and how we work
     - [Create an "about" page to clarify what 18F is and our relationship to GSA](https://github.com/18F/18f.gsa.gov/blob/research/research/3-sprint-kuriouskettle/kuriouskettle-research-results.md#create-an-about-page-to-clarify-what-18f-is-and-our-relationship-to-gsa)
