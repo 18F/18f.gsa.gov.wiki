@@ -11,4 +11,12 @@ In the future, as research gives us more information about how our audiences use
 - Introduce categories (not business units!) to help users explore the projects that are most relevant to them (for instance, `improve public-facing services`, `implements laws or mandates`, and `internal systems`); reopen issue [#2154](https://github.com/18F/18f.gsa.gov/issues/2154) to start this
 - Add richer metadata about each project, such as which design methods were used (reopen [#2300](https://github.com/18F/18f.gsa.gov/issues/2300)), what 18F products (like cloud.gov) were included, when the project started or finished, or other things we haven't dreamt of yet.
 
+### Transparency page or section
+
+If at some point get more information about publishing IAAs or other key documents about how we work (and the go-ahead to do so), we'll need a page or section of the website for this content (history in #1951). Options might include:
+
+- A single, simple page, much like `/developer` or `Code of conduct` pages
+- Blog posts with the information
+- A longer-scroll page with subnav, much like `About` or `Join`
+
 ## Things we have decided not to do
