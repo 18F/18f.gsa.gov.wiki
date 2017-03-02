@@ -2,6 +2,7 @@
 * [Experience principles](Experience-principles)
 * [Project hypotheses](Project-hypotheses)
 * [Content hypothesis](Content-hypothesis)
+* [Hopes & dreams](What-we-would-like-to-do-someday)
 * Blog and Git how-tos and what-ifs
     - [Converting a Google doc to a blog post](Converting-a-Google-Doc-to-a-blog-post)
     - [Tagging on the blog](Tagging-on-the-Blog)
