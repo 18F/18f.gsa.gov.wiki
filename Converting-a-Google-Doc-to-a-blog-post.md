@@ -1,34 +1,81 @@
-The fastest way to convert a Google Doc is to use a command line tool called [Pandoc](http://pandoc.org/). While it does require using the Terminal, it's pretty easy to use if you follow these directions. If you don't have it installed, you should [install it now](http://pandoc.org/installing.html) — and don't worry about the extra instructions for PDF output.
+This page describes how to format and publish a blog post on 18f.gsa.gov. It does not describe the editorial process, which can be found in the [blog drafts repository](https://github.com/18F/blog-drafts/) and assumes you have a post in Google Drive that is scheduled for publication.
 
-1. First download the draft as a docx file. (In the Google Doc, click File > Download as… and choose "Microsoft Word (.docx)"
-1. Create a new branch
-1. Create a new post in `_posts` with a filename like `yyyy-mm-dd-slug-of-your-post-title.md`
-1. Convert the post from docx to markdown with pandoc `pandoc -f docx -t markdown ~/Downloads/Title-of-the-downloaded-file.docx | pbcopy` (This will "copy" the markdown to your computer's clipboard).
-1. Paste (cmd + v) the post into the post file
-1. Download the images from the Google Doc
-    1. Open the inspector (cmd + i)
-    1. Click on the "Resources" tab
-    1. In the left hand panel, click the arrow next to "Frames," then the arrow next to "(edit)" and then "Images."
-    1. Find the photo you need. Right click on it and choose "Open image in new tab" on the image you want to download.
-    1. In the new tab that opens, save the image (cmd + s) to `assets/blog/<slug-for-your-post>/<filename.jpg/png>` where `slug-for-your-post` reflects the title of your post and `filename` is a descriptive name of the image.
-1. Open the post and [check for mistakes made in the conversion](https://github.com/18F/18f.gsa.gov/wiki/Troubleshooting-formatting-with-pandoc)
-1. Make sure internal links are prefixed with `{{ site.baseurl }}`
-1. Run `./serve` to build the site locally, open a browser at http://localhost:4000/site to preview it for yourself
-1. Commit and push your branch to GitHub and you should see a preview at `https://federalist.fr.cloud.gov/preview/18f/18f.gsa.gov/<your-branch>` in a few minutes. `your-branch` is the same branch name you used when you created the branch
+This page also assumes:
+* You have cloned the 18f.gsa.gov repository from GitHub
+* You have Terminal open
+* Your Terminal is in the same location as your 18f.gsa.gov clone.
 
-Alternative pandoc commands:
-* `pandoc -f docx -t markdown ~/Downloads/Title-of-the-downloaded-file.docx > _posts/yyyy-mm-dd-slug-of-your-post-title.md` will convert the post and stick the resulting markdown into a new file (saves you the "paste" step above).
-* Pandoc supports many input formats, if for some reason you don't have a docx, you might be able to still use pandoc to convert to markdown.
-* You can create an alias in your Terminal so that you always get the pandoc command right. Open `~/.zshrc` and add this somewhere near the end. `alias pandocmd="pandoc -f docx -t markdown --atx-headers"`. Now when you need to convert a file, you type `pandocmd /path/to/draft.docx >> _/posts/yyyy-mm-dd-title-slug.md` and your terminal fills in the rest.
+## Step 0: Install Pandoc
 
+Pandoc is a document conversion program. It can take input file formats like docx, odt, and rtf and turn them into other kinds of files like markdown, html, and LaTeX. If you don't have it already, [download and install pandoc here](https://github.com/jgm/pandoc/releases/tag/1.19.2.1). If you do have it, make sure you have version 1.19.2.1 or higher. (You can run `pandoc --version` in your Terminal app to find out what version you have.)
 
-Shortcut flow (requires the alias above):
+## Step 1: Reformat the links in Google Docs
 
-1. Download the Google Doc as a docx file
-1. Pull new changes from `master` and create a new branch off of it
-1. Open the docx file in Word or LibreOffice, copy the frontmatter from the docx and run `pbpaste > _posts/yyyy-mm-dd-title-slug.md`. Then save the docx and run pandoc.
-1. Run `pandocmd /path/to/draft.docx >> _/posts/yyyy-mm-dd-title-slug.md`
-1. Open the post in Atom and check for [conversion errors](https://github.com/18F/18f.gsa.gov/wiki/Troubleshooting-formatting-with-pandoc).
-1. Download images from the Google Doc (See above)
-1. Commit and push to publish to a Federalist preview
+To save yourself time later, reformat all the links in the Google Doc so that none of them are highlighted. You can do this by selecting all the text and hitting the "underline" button twice in the editor.
 
+### What to watch out for at this step:
+
+If, for some reason, the author decided to underline things other than links in the document, that formatting will be lost.
+
+## Step 2: Download the post as an "OpenDocument Format" file
+
+Pandoc converts Google Docs best when they're downloaded as OpenDocument files. You should be able to open an ODT file on your Mac without any special program, but you can [download LibreOffice](https://www.libreoffice.org/) if you need to make any last minute edits to the source file.
+
+1. Open the blog post in Google Docs
+1. Click "File" and hover your mouse over "Download As"
+1. Choose "OpenDocument Format (odt)"
+
+### What to watch out for at this step:
+
+The file will be downloaded in the default location according to your browser's settings.
+
+## Step 3: Add a shortcut for Pandoc in your Terminal
+
+The full Terminal command for converting an odt file to markdown is a bit long. To make that easier to remember, add an alias to your terminal.
+
+1. Run this command `echo "alias pandocmd=pandoc --atx-headers -f odt -t markdown" >> ~/.zshrc`
+
+### What to watch out for at this step:
+
+Those commands should run without any trouble. If they don't, drop into the #18f-site channel for help.
+
+## Step 4: Create a new branch on your 18f.gsa.gov clone
+
+1. Run `git checkout master`
+1. Run `git pull`
+1. Run `git checkout -b new-blog-post`
+
+### What to watch out for at this step:
+
+You may get errors from Git at any of those steps. Most errors can be solved by running `git stash` but ask in the #git channel on Slack if you need help.
+
+## Step 5: Copy the frontmatter into the markdown file
+
+1. Open the blog post on your Mac
+1. Select the frontmatter (all of it from the first `---` to the last `---`) and cut it (command+x) from the odt file
+1. Run `pbpaste > _posts/yyyy-mm-dd-title-of-your-post-as-a-slug.md` where `yyyy-mm-dd` is the publication date and `title-of-your-post-as-a-slug` is the post title in all lowercase with spaces and punctuation replaced by hyphens.
+1. Save the blog post (ODT) file.
+
+This should create a new file with the name `yyyy-mm-dd-title-of-your-post-as-a-slug.md` in your `_posts` directory with the frontmatter you cut from the original file inside it. At the end, the original file should contain _only_ the text of the post.
+
+## Step 6: Convert the blog post to markdown
+
+1. Open the Finder and locate the downloaded ODT file
+1. Type `pandocmd ` (include the space at the end)
+1. Drag the file from Finder into the Terminal window (this should add the path to the file)
+1. Continue typing after the file name ` >> _posts/yyyy-mm-dd-title-of-your-post-as-a-slug.md` 
+    
+    This should result in a command that looks something like this: `pandocmd ~/Downloads/Filename.odt >> _posts/yyyy-mm-dd-title-of-your-post-as-a-slug.md`
+1. Hit *return* (it will look like nothing happened, this is normal)
+1. Run `atom .` to open the 18f.gsa.gov site in Atom 
+1. Find the blog post with the filename you gave in step 5 and open it
+
+If all goes well, you should be looking at the markdown version of your blog post.
+
+### Things to watch out for at this step:
+
+Make sure that the `yyyy-mm-dd-title-of-your-post-as-a-slug` part in this step is the same as you used in step 5.
+
+## Step 7: Check for errors
+
+Sometimes the blog post comes out perfectly but often there are small problems that happen in the conversion process. If people use **bold text** for section headings instead of section headings, for example, you'll have to fix every section heading. Multi-line bulleted and numbered lists also often have problems. Here is a full list of problems you *might* encounter in your conversion. (PS: This is why you removed all the underlines from your links in step 1.)
