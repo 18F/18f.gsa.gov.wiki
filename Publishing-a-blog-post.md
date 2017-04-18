@@ -5,9 +5,19 @@ This page also assumes:
 * You have Terminal open
 * Your Terminal is in the same location as your 18f.gsa.gov clone.
 
+If you're new to Git and GitHub, consider reading through the [18F how-to blog post about it](https://18f.gsa.gov/2015/03/03/how-to-use-github-and-the-terminal-a-guide/), taking Will Slack's GitHub class (watch for announcements about it or chat with Will), or reading [GitHub's guides](https://guides.github.com/activities/hello-world/).
+
 ## Step 0: Install Pandoc
 
 Pandoc is a document conversion program. It can take input file formats like docx, odt, and rtf and turn them into other kinds of files like markdown, html, and LaTeX. If you don't have it already, [download and install pandoc here](https://github.com/jgm/pandoc/releases/tag/1.19.2.1). If you do have it, make sure you have version 1.19.2.1 or higher. (You can run `pandoc --version` in your Terminal app to find out what version you have.)
+
+### Add a shortcut for Pandoc in your Terminal
+
+The full command for converting an odt file to markdown is a bit long. To make that easier to remember, add an alias to your terminal.
+
+* Run this command `echo "alias pandocmd=pandoc --atx-headers -f odt -t markdown" >> ~/.zshrc`
+
+When you run that command, you won't see any confirmation that it worked. To check to see that it was successful, run `which pandocmd`.
 
 ## Step 1: Reformat the links in Google Docs
 
@@ -29,17 +39,7 @@ Pandoc converts Google Docs best when they're downloaded as OpenDocument files. 
 
 The file will be downloaded in the default location according to your browser's settings.
 
-## Step 3: Add a shortcut for Pandoc in your Terminal
-
-The full Terminal command for converting an odt file to markdown is a bit long. To make that easier to remember, add an alias to your terminal.
-
-1. Run this command `echo "alias pandocmd=pandoc --atx-headers -f odt -t markdown" >> ~/.zshrc`
-
-### What to watch out for at this step:
-
-Those commands should run without any trouble. If they don't, drop into the #18f-site channel for help.
-
-## Step 4: Create a new branch on your 18f.gsa.gov clone
+## Step 3: Create a new branch on your 18f.gsa.gov clone
 
 1. Run `git checkout master`
 1. Run `git pull`
@@ -49,7 +49,7 @@ Those commands should run without any trouble. If they don't, drop into the #18f
 
 You may get errors from Git at any of those steps. Most errors can be solved by running `git stash` but ask in the #git channel on Slack if you need help.
 
-## Step 5: Copy the frontmatter into the markdown file
+## Step 4: Copy the frontmatter into the markdown file
 
 1. Open the blog post on your Mac
 1. Select the frontmatter (all of it from the first `---` to the last `---`) and cut it (command+x) from the odt file
@@ -58,7 +58,7 @@ You may get errors from Git at any of those steps. Most errors can be solved by 
 
 This should create a new file with the name `yyyy-mm-dd-title-of-your-post-as-a-slug.md` in your `_posts` directory with the frontmatter you cut from the original file inside it. At the end, the original file should contain _only_ the text of the post.
 
-## Step 6: Convert the blog post to markdown
+## Step 5: Convert the blog post to markdown
 
 1. Open the Finder and locate the downloaded ODT file
 1. Type `pandocmd ` (include the space at the end)
@@ -76,6 +76,20 @@ If all goes well, you should be looking at the markdown version of your blog pos
 
 Make sure that the `yyyy-mm-dd-title-of-your-post-as-a-slug` part in this step is the same as you used in step 5.
 
-## Step 7: Check for errors
+## Step 6: Check for errors
 
 Sometimes the blog post comes out perfectly but often there are small problems that happen in the conversion process. If people use **bold text** for section headings instead of section headings, for example, you'll have to fix every section heading. Multi-line bulleted and numbered lists also often have problems. Here is a full list of problems you *might* encounter in your conversion. (PS: This is why you removed all the underlines from your links in step 1.)
+
+## Step 7: Push your changes
+
+Once you're ready to publish your changes, commit them to Git and push them to GitHub.
+
+1. Run `git add _posts/yyyy-mm-dd-title-of-your-post-as-a-slug.md`
+1. Run `git commit -m "First draft of a blog post"`
+1. Run `git push origin new-blog-post`
+
+In the first step, make sure `yyyy-mm-dd-title-of-your-post-as-a-slug.md` is the same as the file name you used in steps 4 and 5. In the second step, you can put whatever you want in between the `"` marks. In the final command, make sure `new-blog-post` is the same as the branch name you created in step 3.
+
+### Things to watch out for at this step:
+
+If the final `git push` command fails, ask for help in the #git channel on Slack. 
