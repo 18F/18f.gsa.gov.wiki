@@ -15,31 +15,44 @@ Pandoc is a document conversion program. It can take input file formats like doc
 
 The full command for converting an odt file to markdown is a bit long. To make that easier to remember, add an alias to your terminal.
 
-* Run this command `echo "alias pandocmd=pandoc --atx-headers -f odt -t markdown" >> ~/.zshrc`
+* Run this command `echo "alias pandocmd=pandoc --atx-headers -f docx -t markdown_github" >> ~/.zshrc`
 
-When you run that command, you won't see any confirmation that it worked. To check to see that it was successful, run `which pandocmd`.
+When you run that command, you won't see any confirmation that it worked. To check to see that it was successful, run `which pandocmd` and you should see the following output:
+
+```
+pandocmd: aliased to pandoc -f docx -t markdown_github --atx-headers
+```
 
 ## Step 1: Reformat the links in Google Docs
 
-To save yourself time later, reformat all the links in the Google Doc so that none of them are highlighted. You can do this by selecting all the text and hitting the "underline" button twice in the editor.
+To save yourself time later, reformat all the links in the Google Doc so that none of them are highlighted. You can do this by selecting all the text and hitting the "underline" button twice in the editor. After the first click, you'll see all the text underlined, then after the second click none of the text will be highlighted.
 
 ### What to watch out for at this step:
 
 If, for some reason, the author decided to underline things other than links in the document, that formatting will be lost.
 
-## Step 2: Download the post as an "OpenDocument Format" file
+## Step 2: Download the post as an "Microsoft Word (docx)" file
 
-Pandoc converts Google Docs best when they're downloaded as OpenDocument files. You should be able to open an ODT file on your Mac without any special program, but you can [download LibreOffice](https://www.libreoffice.org/) if you need to make any last minute edits to the source file.
+Pandoc converts Google Docs best when they're downloaded as Microsoft Word files. You should be able to open the downloaded file on your Mac but you may want to [download a copy of LibreOffice](https://www.libreoffice.org/download/download/) or Microsoft Office for any final edits you may need to make. There are [instructions in the handbook for getting a copy of Microsoft Office](https://handbook.18f.gov/gsa-tools-equipment-and-transit/#get-a-copy-of-microsoft-office).
 
 1. Open the blog post in Google Docs
 1. Click "File" and hover your mouse over "Download As"
-1. Choose "OpenDocument Format (odt)"
+1. Choose "Microsoft Word (docx)"
 
 ### What to watch out for at this step:
 
 The file will be downloaded in the default location according to your browser's settings.
 
 ## Step 3: Create a new branch on your 18f.gsa.gov clone
+
+#### GitHub Desktop users
+
+1. Switch to the `master` branch
+1. Click the "sync" button
+1. Click the "Add a branch" button
+1. Give the branch a unique name and click the "Create branch" button
+
+#### Terminal users
 
 1. Run `git checkout master`
 1. Run `git pull`
