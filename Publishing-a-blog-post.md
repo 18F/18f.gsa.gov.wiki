@@ -104,7 +104,13 @@ Make sure that the `yyyy-mm-dd-title-of-your-post-as-a-slug` part in this step i
 
 Sometimes the blog post comes out perfectly but often there are small problems that happen in the conversion process. If people use **bold text** for section headings instead of Heading 1 or Heading 2, for example, you'll have to fix every section heading. Multi-line bulleted and numbered lists also often have problems. Here is a full list of problems you *might* encounter in your conversion. (PS: This is why you removed all the underlines from your links in step 1.)
 
-## Step 7: Push your changes
+## Step 7: Add images, blog components, and update post front matter 
+
+There is an [example blog post](https://github.com/18F/18f.gsa.gov/blob/master/examples/blog-post.md) that contains examples of common patterns seen on blog posts, as well as required and optional front matter that populates a post.
+
+More documentation is available in the [style guide](https://18f.gsa.gov/styleguide/blog/). 
+
+## Step 8: Push your changes
 
 Once you're ready to publish your changes, commit them to Git and push them to GitHub.
 
