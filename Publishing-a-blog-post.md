@@ -2,26 +2,17 @@ This page describes how to format and publish a blog post on 18f.gsa.gov. It doe
 
 This page also assumes:
 * You have cloned the 18f.gsa.gov repository from GitHub
-* You have Terminal open
-* Your Terminal is in the same location as your 18f.gsa.gov clone. (On GitHub Desktop, you can right click on the repository name and choose "Open in Terminal" to get yourself in the right spot.)
+* You have GitHub Desktop installed. If you don't, [go grab it from GitHub!](https://desktop.github.com/)
 
-If you're new to Git and GitHub, consider reading through the [18F how-to blog post about it](https://18f.gsa.gov/2015/03/03/how-to-use-github-and-the-terminal-a-guide/), taking Will Slack's GitHub class (watch for announcements about it or chat with Will), or reading [GitHub's guides](https://guides.github.com/activities/hello-world/).
+## Step 0: Install Pandoc and the Finder service
 
-## Step 0: Install Pandoc
+Pandoc is a document conversion program. It can take input file formats like docx, and odt and turn them into other kinds of files like markdown, and html.
 
-Pandoc is a document conversion program. It can take input file formats like docx, and odt and turn them into other kinds of files like markdown, and html. If you don't have it already, [download pandoc here and run the installer `.pkg` file](https://github.com/jgm/pandoc/releases/tag/1.19.2.1) to add it to your computer. If you do have it, make sure you have version 1.19.2.1 or higher. (You can run `pandoc --version` in your Terminal app to find out what version you have.)
+1. If you don't have it already, [download Pandoc here and run the installer `.pkg` file](https://github.com/jgm/pandoc/releases/tag/1.19.2.1).
+1. Once you have Pandoc installed, download [this workflow application](/assets/convert2markdown.workflow) and double click to install it.
+1. When you see this screen, choose Install.
 
-### Add a shortcut for Pandoc in your Terminal
-
-The full command for converting an odt file to markdown is a bit long. To make that easier to remember, add an alias to your terminal.
-
-* Run this command `echo "alias pandocmd=pandoc --atx-headers -f docx -t markdown_github" >> ~/.zshrc && source ~/.zshrc`
-
-When you run that command, you won't see any confirmation that it worked. To check to see that it was successful, run `which pandocmd` and you should see the following output:
-
-```
-pandocmd: aliased to pandoc -f docx -t markdown_github --atx-headers
-```
+![Choose "Install" on the confirmation screen.](/assets/confirm-wflow-install.png)
 
 ## Step 1: Reformat the links in Google Docs
 
@@ -54,67 +45,95 @@ If you haven't "cloned" the 18F site repository yet, you should do that now. You
 1. Click the "Add a branch" button
 1. Give the branch a unique name and click the "Create branch" button
 
+![New branch](/assets/new-branch.png)
+
 #### Terminal users
 
 1. Run `git checkout master`
 1. Run `git pull`
 1. Run `git checkout -b new-blog-post`
 
-### What to watch out for at this step:
-
-You may get errors from Git at any of those steps. Most errors can be solved by running `git stash` but ask in the #git channel on Slack if you need help.
-
 ## Step 4: Copy the frontmatter into the markdown file
-
-Follow all of these steps.
 
 ### In your word processor (Word or LibreOffice)
 
 1. Open the docx of the blog post on your Mac
 1. Select the frontmatter (all of it from the first `---` to the last `---`) and cut it (command+x)
 
-### In your Terminal
+![The frontmatter of a sample blog post selected in LibreOffice](/assets/copy-frontmatter.png)
 
-1. Run `pbpaste > _posts/yyyy-mm-dd-title-of-your-post-as-a-slug.md` where `yyyy-mm-dd` is the publication date and `title-of-your-post-as-a-slug` is the post title in all lowercase with spaces and punctuation replaced by hyphens. For example, if today is April 24, 2017, and your post's title is "How to create blog posts at 18F" your filename will be: `2017-04-24-how-to-create-blog-posts-at-18f.md`.
+### In GitHub Desktop
 
-### In your word processor
-1. Save the blog post (docx) file and quit
+1. Right click on your 18f.gsa.gov clone in the left sidebar
+1. Choose "Open in Atom"
+
+![The open in Atom dialog in GitHub Desktop](/assets/open-atom.png)
+
+### In Atom
+
+1. Create a new file (command + N or File -> New File in the menu)
+1. Paste (command + V or Edit -> Paste)
+1. Save (command + S or File -> Save)
+
+    For the filename, use today's date in `yyyy-mm-dd` format plus the post title in lowercase, with spaces replaced by dashes. For example `2017-04-27-sample-blog-post.md`
+1. Enter the filename and click Save
+
+![Save dialog in atom](/assets/save-dialog.png)
+
+### Back in your word processor
+
+1. Save the original blog post docx file and quit
+
+### Check your work
 
 Now you should have a new file with the name `yyyy-mm-dd-title-of-your-post-as-a-slug.md` in your `_posts` directory with the frontmatter you cut from the original file inside it. At the end, the original file should contain _only_ the text of the post.
 
 ## Step 5: Convert the blog post to markdown
 
 1. Open the Finder and locate the downloaded docx file
-1. Type `pandocmd ` (include the space at the end)
-1. Drag the file from Finder into the Terminal window (this should add the path to the file)
-1. Continue typing after the file name ` >> _posts/yyyy-mm-dd-title-of-your-post-as-a-slug.md` 
-    
-    This should result in a command that looks something like this: `pandocmd /Users/18F/Downloads/Filename.docx >> _posts/yyyy-mm-dd-title-of-your-post-as-a-slug.md`
-1. Hit *return* (it will look like nothing happened, this is normal)
-1. Run `atom .` to open the 18f.gsa.gov site in Atom
-1. Find the blog post with the filename you gave in step 5 and open it
+1. Right click the docx file and choose "convert2markdown" under the "Services menu"
 
-If all goes well, you should be looking at the markdown version of your blog post. To preview the content of the post type, `control + shift + M`. This will pull up your post in a preview pane beside the markdown.
+![the convert2markdown item in the services menu](/assets/convert2markdown.png)
 
-### Things to watch out for at this step:
+## In Atom
+1. Open the markdown file you just saved
+1. Paste (command + V or Edit -> Paste)
 
-Make sure that the `yyyy-mm-dd-title-of-your-post-as-a-slug` part in this step is the same one you used in step 5.
+    If all goes well, you should be looking at the markdown version of your blog post. To preview the content of the post type, `control + shift + M`. This will pull up your post in a preview pane beside the markdown.
+
+1. Save (command + S)
 
 ## Step 6: Check for errors
 
-Sometimes the blog post comes out perfectly but often there are small problems that happen in the conversion process. If people use **bold text** for section headings instead of Heading 1 or Heading 2, for example, you'll have to fix every section heading. Multi-line bulleted and numbered lists also often have problems. Here is a full list of problems you *might* encounter in your conversion. (PS: This is why you removed all the underlines from your links in step 1.)
+Sometimes the blog post comes out perfectly but often there are small problems that happen in the conversion process. If people use **bold text** for section headings instead of Heading 1 or Heading 2, for example, you'll have to fix every section heading. Multi-line bulleted and numbered lists also often have problems. [Here is a full list of problems you *might* encounter in your conversion.]
 
-## Step 7: Add images, blog components, and update post front matter 
+(PS: This is why you removed all the underlines from your links in step 1.)
+
+## Step 7: Add images, blog components, and update post front matter
 
 There is an [example blog post](https://github.com/18F/18f.gsa.gov/blob/master/examples/blog-post.md) that contains examples of common patterns seen on blog posts, as well as required and optional front matter that populates a post.
 
-More documentation is available in the [style guide](https://18f.gsa.gov/styleguide/blog/). 
+More documentation is available in the [style guide](https://18f.gsa.gov/styleguide/blog/).
 
 ## Step 8: Push your changes
 
 Once you're ready to publish your changes, commit them to Git and push them to GitHub.
 
 ### GitHub Desktop users
+
+1. Make sure all the files you changed show up in the application's middle column
+
+![GitHub Desktop with](/assets/one-changed-file.png)
+
+1. Make sure all the files you want to publish are checked. Write a brief message in the text boxes and click "Commit to `branch`" (where `branch` is the name you chose in step 3).
+
+![Write a commit message](/assets/commit-message.png)
+
+1. Click the publish button to send your blog post to GitHub.
+
+![Publish button](/assets/publish.png)
+
+1. Click the "Pull Request" button to create a pull request.
 
 ### Terminal users
 
@@ -126,4 +145,4 @@ In the first step, make sure `yyyy-mm-dd-title-of-your-post-as-a-slug.md` is the
 
 ### Things to watch out for at this step:
 
-If the final `git push` command fails, ask for help in the #git channel on Slack. 
+If the final `git push` command fails, ask for help in the #git channel on Slack.
