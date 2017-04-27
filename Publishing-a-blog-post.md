@@ -12,7 +12,7 @@ Pandoc is a document conversion program. It can take input file formats like doc
 1. Once you have Pandoc installed, download [this workflow application](/assets/convert2markdown.workflow) and double click to install it.
 1. When you see this screen, choose Install.
 
-![Choose "Install" on the confirmation screen.](/assets/confirm-wflow-install.png)
+![Choose "Install" on the confirmation screen.]({{site.baseurl}}/assets/confirm-wflow-install.png)
 
 ## Step 1: Reformat the links in Google Docs
 
