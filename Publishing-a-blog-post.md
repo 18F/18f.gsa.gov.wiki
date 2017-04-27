@@ -2,7 +2,7 @@ This page describes how to format and publish a blog post on 18f.gsa.gov. It doe
 
 This page also assumes:
 * You have cloned the 18f.gsa.gov repository from GitHub
-* You have [GitHub Desktop](https://desktop.github.com) installed or are comfortable using Git from the Terminal.
+* You have [GitHub Desktop](https://desktop.github.com) installed or are comfortable using Git from the Terminal. **This process does not require using the Terminal.**
 
 ## Step 0: Install Pandoc and the Finder service
 
