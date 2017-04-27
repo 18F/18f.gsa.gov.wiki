@@ -2,14 +2,14 @@ This page describes how to format and publish a blog post on 18f.gsa.gov. It doe
 
 This page also assumes:
 * You have cloned the 18f.gsa.gov repository from GitHub
-* You have GitHub Desktop installed. If you don't, [go grab it from GitHub!](https://desktop.github.com/)
+* You have [GitHub Desktop](https://desktop.github.com) installed or are comfortable using Git from the Terminal.
 
 ## Step 0: Install Pandoc and the Finder service
 
 Pandoc is a document conversion program. It can take input file formats like docx, and odt and turn them into other kinds of files like markdown, and html.
 
 1. If you don't have it already, [download Pandoc here and run the installer `.pkg` file](https://github.com/jgm/pandoc/releases/tag/1.19.2.1).
-1. Once you have Pandoc installed, download [this workflow application](/assets/convert2markdown.workflow) and double click to install it.
+1. Once you have Pandoc installed, download [this workflow application](assets/convert2markdown.workflow) and double click to install it.
 1. When you see this screen, choose Install.
 
 ![Choose "Install" on the confirmation screen.](assets/confirm-wflow-install.png)
@@ -45,7 +45,7 @@ If you haven't "cloned" the 18F site repository yet, you should do that now. You
 1. Click the "Add a branch" button
 1. Give the branch a unique name and click the "Create branch" button
 
-![New branch](/assets/new-branch.png)
+![New branch](assets/new-branch.png)
 
 #### Terminal users
 
@@ -60,14 +60,14 @@ If you haven't "cloned" the 18F site repository yet, you should do that now. You
 1. Open the docx of the blog post on your Mac
 1. Select the frontmatter (all of it from the first `---` to the last `---`) and cut it (command+x)
 
-![The frontmatter of a sample blog post selected in LibreOffice](/assets/copy-frontmatter.png)
+![The frontmatter of a sample blog post selected in LibreOffice](assets/copy-frontmatter.png)
 
 ### In GitHub Desktop
 
 1. Right click on your 18f.gsa.gov clone in the left sidebar
 1. Choose "Open in Atom"
 
-![The open in Atom dialog in GitHub Desktop](/assets/open-atom.png)
+![The open in Atom dialog in GitHub Desktop](assets/open-atom.png)
 
 ### In Atom
 
@@ -78,7 +78,7 @@ If you haven't "cloned" the 18F site repository yet, you should do that now. You
     For the filename, use today's date in `yyyy-mm-dd` format plus the post title in lowercase, with spaces replaced by dashes. For example `2017-04-27-sample-blog-post.md`
 1. Enter the filename and click Save
 
-![Save dialog in atom](/assets/save-dialog.png)
+![Save dialog in atom](assets/save-dialog.png)
 
 ### Back in your word processor
 
@@ -93,7 +93,7 @@ Now you should have a new file with the name `yyyy-mm-dd-title-of-your-post-as-a
 1. Open the Finder and locate the downloaded docx file
 1. Right click the docx file and choose "convert2markdown" under the "Services menu"
 
-![the convert2markdown item in the services menu](/assets/convert2markdown.png)
+![the convert2markdown item in the services menu](assets/convert2markdown.png)
 
 ## In Atom
 1. Open the markdown file you just saved
@@ -123,15 +123,15 @@ Once you're ready to publish your changes, commit them to Git and push them to G
 
 1. Make sure all the files you changed show up in the application's middle column
 
-![GitHub Desktop with](/assets/one-changed-file.png)
+![GitHub Desktop with](assets/one-changed-file.png)
 
 1. Make sure all the files you want to publish are checked. Write a brief message in the text boxes and click "Commit to `branch`" (where `branch` is the name you chose in step 3).
 
-![Write a commit message](/assets/commit-message.png)
+![Write a commit message](assets/commit-message.png)
 
 1. Click the publish button to send your blog post to GitHub.
 
-![Publish button](/assets/publish.png)
+![Publish button](assets/publish.png)
 
 1. Click the "Pull Request" button to create a pull request.
 
