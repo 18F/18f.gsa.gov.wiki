@@ -10,4 +10,3 @@
     - [Git troubleshooting](Git-Troubleshooting)
     - [Troubleshooting formatting with pandoc](Troubleshooting-formatting-with-pandoc)
     - [If blog posts don't publish automatically](What-to-do-if-blog-posts-don't-publish-automatically)
-* [Finding the right image for a project page](Finding-the-right-image-for-a-project-page)
