@@ -7,7 +7,6 @@ This wiki is home to planning and roadmap documents for the [18F website](https:
 * We store research materials in the [research branch](https://github.com/18F/18f.gsa.gov/tree/research), organized by sprint name.
 * For editorial style, we follow the [18F Content Guide](https://pages.18f.gov/content-guide/).
 * Our [project hypotheses](Project-hypotheses) document what we're doing, and why.
-* [What we would like to do someday](What-we-would-like-to-do-someday) is a list of possibilities, hopes, and dreams that aren't quite tasks yet.
 * [Helpful thread on analytics](https://github.com/18F/18f.gsa.gov/issues/2014)
 
 ## Core hypotheses / current work
