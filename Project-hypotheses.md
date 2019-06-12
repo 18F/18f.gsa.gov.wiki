@@ -52,6 +52,6 @@ We will know we are right when…
 
 ***
 
-We believe that **keeping the design current with the Web Design Standards**  
+We believe that **keeping the design current with the Web Design System**  
 will result in **a more maintainable site that supports 18F employees**.  
 We will know we are right when **we get feedback that it’s easier for new employees to get the site running locally**
