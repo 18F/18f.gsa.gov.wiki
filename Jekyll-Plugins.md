@@ -107,5 +107,6 @@ layout](https://github.com/18F/18f.gsa.gov/blob/staging/_layouts/dashboard.html)
 - 'jekyll_frontmatter_tests': Allows us to define tests for each document
   type. (Technically we wrote this but it's a gem.)
 - 'jekyll-feed': Creates a standard RSS feed for the blog.
+- 'jekyll-seo-tag': Add metadata tags for search engines and social networks to better index and display your site's content.
 
 
