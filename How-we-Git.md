@@ -37,7 +37,11 @@ First, make sure you [run through the GitHub tutorial](https://18f.gsa.gov/2015/
     
     Now you're in an application called `vim`, a text editor kind of like Sublime, but it only works from the command line. You might notice you can't type much in vim, and there's no obvious way to get out of it. Here are some quick tips. Learn more by playing the Zelda-meets-text-editing game [Vim Adventures](http://vim-adventures.com/) or by reading [this in-depth guide](https://www.linux.com/learn/tutorials/228600-vim-101-a-beginners-guide-to-vim).
     
-    **If you don't want to use `vim`** you can use Sublime or Atom or your favorite text editor by following [these instructions in the GitHub Help pages.](https://help.github.com/articles/associating-text-editors-with-git/)
+    **If you don't want to use `vim`**
+    - You can use Sublime or Atom or your favorite text editor by following [these instructions in the GitHub Help pages.](https://help.github.com/articles/associating-text-editors-with-git/)
+
+    **OR**
+    - You can add your commit message in one line! Just run `git commit -m 'Created my new post'` and your commit is complete. No need for VIM or you go to text editor. 
 
     Type `I` to enter "insert mode" and then write your commit message. This should be a detailed and descriptive message about what you are changing. 
 
