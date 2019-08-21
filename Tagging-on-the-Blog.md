@@ -31,8 +31,9 @@ When we fixed that problem we also set up redirects for the older URLs to go to 
 With that in mind, please, use [the list below](#which-tags-to-use) and the [formatting rules above](#formatting) as your guide for tagging posts, _not_ the contents of your `_site/tags` folder.
 
 ## Which tags to use?
-Try to use one of the tags below _(last updated Feb. 16th, 2017)_. **[The most current version of this list lives here](https://github.com/18F/18f.gsa.gov/blob/master/tests/schema/tags.yml)**.
+Try to use one of the tags below _(last updated August 2019)_. **[The most current version of this list lives here](https://github.com/18F/18f.gsa.gov/blob/master/tests/schema/tags.yml)**.
 
+- 10x
 - 18f
 - 18f.gsa.gov
 - accessibility
@@ -40,8 +41,11 @@ Try to use one of the tags below _(last updated Feb. 16th, 2017)_. **[The most c
 - agency work
 - agile
 - agile bpa
+- alaska
 - analytics.usa.gov
+- anniversary
 - api
+- ask 18f
 - best practices
 - c2
 - calc
@@ -52,6 +56,7 @@ Try to use one of the tags below _(last updated Feb. 16th, 2017)_. **[The most c
 - communicart
 - communication tools and practices
 - content design
+- convincing stakeholders
 - culture
 - culture change
 - data access
@@ -59,6 +64,7 @@ Try to use one of the tags below _(last updated Feb. 16th, 2017)_. **[The most c
 - day in the life
 - demo day
 - department of commerce
+- department of justice
 - department of labor
 - design
 - devops
@@ -68,19 +74,23 @@ Try to use one of the tags below _(last updated Feb. 16th, 2017)_. **[The most c
 - discovery.gsa.gov
 - distributed
 - education
+- encasement
 - environmental protection agency
 - eregulations
 - evangelism
 - events
 - every kid in a park
+- fbi
 - fbopen
 - fec.gov
 - federal front door
 - federalist
 - foia
+- forest service
 - general services administration
 - gov.uk
 - guides
+- gsa
 - hackathons
 - health and human services
 - hiring
@@ -89,18 +99,25 @@ Try to use one of the tags below _(last updated Feb. 16th, 2017)_. **[The most c
 - hub
 - identity
 - interview
+- it centralization
 - jekyll
 - join us
+- legacy
 - lessons learned
+- login.gov
 - machine learning
 - micro-purchase platforms
 - midas
+- military
 - modern practices
 - modular contracting
 - myusa
+- nasa
 - navy reserve
+- national science foundation
 - national technical information service
 - navy reserve
+- new ten
 - onboarding
 - open data
 - open government
@@ -110,6 +127,7 @@ Try to use one of the tags below _(last updated Feb. 16th, 2017)_. **[The most c
 - platforms
 - presidential innovation fellows
 - product
+- product launch
 - procurement
 - public buildings service
 - pulse.cio.gov
@@ -122,7 +140,7 @@ Try to use one of the tags below _(last updated Feb. 16th, 2017)_. **[The most c
 - talent
 - technical debt
 - technical guides
-- technology transformation service
+- technology transformation services
 - testing
 - tools you can use
 - training
@@ -138,5 +156,5 @@ Try to use one of the tags below _(last updated Feb. 16th, 2017)_. **[The most c
 - user-centered design
 - video
 - vote.usa.gov
-- web design standards
+- web design system
 - workshop
