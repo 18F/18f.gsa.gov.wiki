@@ -30,7 +30,7 @@ When we fixed that problem we also set up redirects for the older URLs to go to 
 
 With that in mind, please, use [the list below](#which-tags-to-use) and the [formatting rules above](#formatting) as your guide for tagging posts, _not_ the contents of your `_site/tags` folder.
 
-## Adding a new tag.
+## Adding a new tag
 
 When adding a new tag in a blog post's `tags` key, you may need to add the new tag to the tests in the [/tests/schema/tags.yml](/tests/schema/tags.yml) list.  Note, this only applies to tags that have not already been added to the tag list.
 
