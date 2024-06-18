@@ -22,6 +22,9 @@ A full pa11y scan is performed against `main` every morning at 4:58am ET. The Ci
 
 At the end of the nightly pa11y scan if errors are detected [a POST is made using cURL](https://github.com/18F/18f.gsa.gov/blob/caley/nightly-pa11y-scan/.circleci/config.yml#L94) to `https://api.github.com/repos/18f/18f.gsa.gov/dispatches`. This POST sends a JSON body to GitHub, the JSON is formed using the `jq` utility and includes the base64 encoded contents of the `pa11y-errors` file in the `client_payload` key of the JSON. This POST causes a GitHub action that creates a new issue to be executed.
 
+### GitHub API Authentication Token (Personal Access Token)
+The [authentication token used](https://github.com/18F/18f.gsa.gov/blob/caley/nightly-pa11y-scan/.circleci/config.yml#L97) to call GitHub is stored as a [CircleCI environment variable](https://app.circleci.com/settings/project/github/18F/18f.gsa.gov/environment-variables) named `GITHUB_TOKEN`. This token is a [fine-grained personal access token](https://github.blog/2022-10-18-introducing-fine-grained-personal-access-tokens-for-github/) created by Caley Woods (caley.woods@gsa.gov) that has `contents:write` access granted just to the `18f/18f.gsa.gov` repository, the resource owner is the 18F organization but the token has no permissions to the 18F GitHub organization.
+
 ## GitHub action
 
 [The new issue GitHub action](https://github.com/18F/18f.gsa.gov/blob/main/.github/workflows/repository_dispatch_create_issue.yml) works on the `repository_dispatch` event which is started by the GitHub API call to the `/dispatches` endpoint mentioned above in the GitHub API step. The action receives the base64 encoded error output from pa11y, decodes it, and uses it to create a new GitHub issue with the pa11y error output in the issue body. 
