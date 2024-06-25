@@ -59,7 +59,7 @@ At the end of the nightly pa11y scan if errors are detected [a POST is made usin
 The [authentication token used](https://github.com/18F/18f.gsa.gov/blob/caley/nightly-pa11y-scan/.circleci/config.yml#L97) to call GitHub is stored as a [CircleCI environment variable](https://app.circleci.com/settings/project/github/18F/18f.gsa.gov/environment-variables) named `GITHUB_TOKEN`. This token is a [fine-grained personal access token](https://github.blog/2022-10-18-introducing-fine-grained-personal-access-tokens-for-github/) created by Caley Woods (caley.woods@gsa.gov) that has `contents:write` access granted just to the `18f/18f.gsa.gov` repository, the resource owner is the 18F organization but the token has no permissions to the 18F GitHub organization.
 
 #### Token compromise remediation
-[tbd] The token can be deleted by the GitHub admins (needs verified)
+Reach out to (insert principal engineer who owns the token here, temporarily it's Caley Woods caley.woods@gsa.gov) as well as the GitHub admins in #admins-github on Slack to have the token revoked. If an incident has taken place where the token was used maliciously, follow the [security incident portion of the TTS handbook](https://handbook.tts.gsa.gov/general-information-and-resources/tech-policies/security-incidents/).
 
 ### GitHub action
 
