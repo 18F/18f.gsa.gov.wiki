@@ -68,7 +68,7 @@ The token is generated to have the maximum lifetime of one year. To create a new
 After the token is created, copy its value from the GitHub UI and replace the `GITHUB_TOKEN` [environment variable](https://app.circleci.com/settings/project/github/18F/18f.gsa.gov/environment-variables) for the 18f.gsa.gov project within CircleCI. As long as the personal access token has been approved no other changes are required. If you're unsure whether or not the token is approved, you'll see a "Pending" badge displayed on the token in the [tokens list](https://github.com/settings/tokens?type=beta).
 
 > [!NOTE]  
-> Note: GitHub does allow you to "regenerate" a personal access token and extend its duration but in testing this a "bad credentials" error was encountered after the token had expired and was regenerated. For this reason it's recommended to create a new personal access token and update CircleCI with the new token when the old token is approaching its expiration date.
+> Note: GitHub does allow you to regenerate a personal access token and extend its duration but in testing this a "bad credentials" error was encountered after the token had expired and was regenerated. For this reason it's recommended to create a new personal access token and update CircleCI with the new token when the old token is approaching its expiration date.
 
 ### GitHub action
 
