@@ -1,1 +1,1 @@
-Created by the 18F Website and Blog teams. All content has been dedicated to the public domain and released CC0 where appropriate per [18F's open source policy](https://github.com/18F/open-source-policy/blob/master/policy.md).
+All content is in the public domain and released CC0 where appropriate per [18F's open source policy](https://github.com/18F/open-source-policy/blob/master/policy.md).
